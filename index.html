@@ -4,179 +4,242 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>পলিয়ানপুর দাখিল মাদ্রাসা | মহেশপুর, ঝিনাইদহ</title>
-<meta name="description" content="পলিয়ানপুর দাখিল মাদ্রাসা, জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ। স্থাপিত ১৯৯৭। নোটিশ, ভর্তি তথ্য, ফলাফল ও যোগাযোগ।">
-<meta name="theme-color" content="#0b5d3b">
+<meta name="description" content="পলিয়ানপুর দাখিল মাদ্রাসা, জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ। প্রতিষ্ঠিত ১৯৯৭।">
+<meta name="theme-color" content="#063d27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
 <style>
-/* ===== রং পরিবর্তন করতে শুধু এখানে বদলান ===== */
+/* ===== রং পরিবর্তন করতে এখানে বদলান ===== */
 :root{
-  --green:#0b5d3b; --green-dark:#063d27; --green-soft:#eaf5ef;
-  --gold:#c9a227; --gold-light:#f3df9b;
-  --white:#fff; --text:#22312a; --muted:#5c6f65;
-  --shadow:0 8px 28px rgba(6,61,39,.10); --radius:16px;
+  --green:#0b5d3b; --green-dark:#063d27; --green-soft:#eef6f1;
+  --gold:#c9a227; --gold-light:#f3df9b; --cream:#fffbef;
+  --text:#1f3028; --muted:#586b61; --line:#dcebe2;
+  --shadow:0 10px 30px rgba(6,61,39,.09); --radius:18px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:'Hind Siliguri',sans-serif;color:var(--text);background:var(--white);line-height:1.75;overflow-x:hidden}
-h1,h2,h3{font-family:'Noto Serif Bengali','Hind Siliguri',serif;line-height:1.45}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{font-family:'Hind Siliguri',sans-serif;color:var(--text);background:#fff;line-height:1.75;overflow-wrap:break-word}
+h1,h2,h3{font-family:'Noto Serif Bengali','Hind Siliguri',serif;line-height:1.55}
 a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.container{width:min(1140px,100% - 32px);margin-inline:auto}
+img,svg{max-width:100%}
+.container{width:calc(100% - 32px);max-width:1140px;margin-inline:auto}
+.grid>*,.split>*,.stats>*{min-width:0}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+/* সম্পাদনাযোগ্য খালি ঘর */
+.ph{color:#7a5d00;background:var(--cream);border:1px dashed var(--gold);border-radius:6px;padding:0 7px;font-weight:500;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sample{display:inline-block;font-size:.78rem;font-weight:600;color:#7a5d00;background:var(--cream);border:1px dashed var(--gold);border-radius:30px;padding:1px 12px;margin-bottom:10px}
 
 /* হেডার */
-.topbar{background:var(--green-dark);color:var(--gold-light);font-size:.88rem;padding:6px 0}
-.topbar .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
-.masthead{padding:16px 0;background:linear-gradient(90deg,var(--white),var(--green-soft),var(--white))}
-.brand{display:flex;align-items:center;justify-content:center;gap:16px;text-align:center}
-.logo{width:76px;height:76px;flex:none;border-radius:50%;border:3px solid var(--gold);background:var(--green);color:var(--gold-light);display:grid;place-items:center;overflow:hidden;font-weight:700;font-size:.9rem}
-.logo img{width:100%;height:100%;object-fit:cover}
-.brand h1{color:var(--green);font-size:clamp(1.3rem,4.6vw,2.2rem)}
-.brand p{color:var(--muted);font-size:.95rem}
+.topbar{background:var(--green-dark);color:var(--gold-light);font-size:.85rem;padding:6px 0}
+.topbar .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+.masthead{padding:18px 0;background:radial-gradient(circle at 50% 0,var(--cream),#fff 70%)}
+.brand{display:flex;align-items:center;justify-content:center;gap:18px}
+.logo{width:96px;height:96px;flex:none}
+.logo svg,.logo img{display:block;width:100%;height:100%;object-fit:contain}
+.brand h1{color:var(--green);font-size:clamp(1.25rem,5.2vw,2.35rem)}
+.brand p{color:var(--muted);font-size:.95rem;line-height:1.6}
 
 /* মেনু */
-nav{position:sticky;top:0;z-index:50;background:var(--green);border-bottom:3px solid var(--gold);box-shadow:var(--shadow)}
-nav .container{display:flex;justify-content:center;align-items:center;min-height:52px}
-.menu{display:flex;list-style:none;flex-wrap:wrap;justify-content:center}
-.menu a{display:block;color:#fff;padding:12px 13px;font-weight:500;border-bottom:3px solid transparent}
-.menu a:hover,.menu a.active{color:var(--gold-light);border-bottom-color:var(--gold-light)}
-.menu-btn{display:none;background:none;border:1px solid var(--gold);color:#fff;font:inherit;padding:5px 14px;border-radius:8px;cursor:pointer}
+nav{position:sticky;top:0;z-index:50;background:var(--green-dark);border-bottom:3px solid var(--gold);box-shadow:var(--shadow)}
+.menu{display:flex;flex-wrap:wrap;justify-content:center;list-style:none;gap:2px;padding:8px 0}
+.menu a{display:block;color:#fff;padding:6px 13px;border-radius:30px;font-weight:500}
+.menu a:hover,.menu a.active{background:var(--gold);color:var(--green-dark)}
+.navbar{display:none}
 
 /* হিরো */
-.hero{position:relative;color:#fff;text-align:center;padding:76px 0 100px;background:linear-gradient(135deg,var(--green-dark),var(--green) 60%,#12805a);overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;opacity:.13;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23f3df9b'%3E%3Cpath d='M20 20h40v40H20z'/%3E%3Cpath d='M40 12l28 28-28 28-28-28z'/%3E%3C/g%3E%3C/svg%3E")}
+.hero{position:relative;color:#fff;text-align:center;padding:68px 0 110px;background:linear-gradient(150deg,var(--green-dark),var(--green) 65%,#137a52);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='none' stroke='%23f3df9b'%3E%3Cpath d='M18 18h36v36H18z'/%3E%3Cpath d='M36 11l25 25-25 25-25-25z'/%3E%3Ccircle cx='36' cy='36' r='8'/%3E%3C/g%3E%3C/svg%3E")}
 .hero .container{position:relative}
-.bismillah{font-size:1.7rem;color:var(--gold-light);margin-bottom:12px}
-.hero h2{font-size:clamp(1.7rem,6vw,3.1rem);margin-bottom:12px}
-.hero p{max-width:640px;margin:0 auto 26px;font-size:1.1rem;opacity:.95}
-.btn{display:inline-block;padding:11px 28px;border-radius:40px;font:inherit;font-weight:600;border:2px solid var(--gold);cursor:pointer;transition:.25s;margin:5px}
-.btn-gold{background:var(--gold);color:var(--green-dark)}
-.btn-line{color:#fff}
-.btn:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.2)}
-.skyline{position:absolute;bottom:-1px;left:0;width:100%;height:55px;fill:#fff}
+.bismillah{font-size:clamp(1.35rem,6vw,2rem);color:var(--gold-light);line-height:2}
+.hero h2{font-size:clamp(1.45rem,6.4vw,3rem);margin:8px 0 12px}
+.hero h2 span{color:var(--gold-light)}
+.hero p{max-width:650px;margin:0 auto 24px;font-size:1.08rem}
+.since{display:inline-block;border:1px solid var(--gold);border-radius:30px;padding:2px 18px;color:var(--gold-light);margin-bottom:6px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;text-align:center;padding:10px 28px;border-radius:40px;border:2px solid var(--gold);font:inherit;font-weight:600;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.gold{background:var(--gold);color:var(--green-dark)}
+.green{background:var(--green);border-color:var(--green);color:#fff}
+.arches{position:absolute;bottom:-1px;left:0;width:100%;height:48px;fill:#fff}
 
-/* পরিসংখ্যান */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-18px;position:relative;z-index:2}
-.stat{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border-top:4px solid var(--gold);text-align:center;padding:18px 8px}
-.stat strong{display:block;color:var(--green);font-size:1.7rem}
+/* তথ্যকার্ড */
+.stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-48px;z-index:2}
+.stat{background:#fff;border:1px solid var(--line);border-bottom:4px solid var(--gold);border-radius:var(--radius);box-shadow:var(--shadow);text-align:center;padding:18px 10px}
+.stat strong{display:block;color:var(--green);font-size:1.5rem}
+.stat strong .ph{font-size:.9rem}
 
-/* সাধারণ সেকশন */
-section{padding:64px 0}
+/* সাধারণ */
+section{padding:68px 0}
 .alt{background:var(--green-soft)}
-.title{text-align:center;margin-bottom:36px}
-.title h2{color:var(--green);font-size:clamp(1.5rem,4.5vw,2.1rem)}
-.title h2::after{content:"❖";display:block;color:var(--gold);font-size:1.1rem}
-.title p{color:var(--muted)}
-.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
-.card{background:#fff;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);border:1px solid #e3eee8}
-.card h3{color:var(--green);font-size:1.15rem;margin-bottom:6px}
-.two{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:start}
-.two p{margin-bottom:12px;text-align:justify}
+.title{text-align:center;margin-bottom:34px}
+.title small{color:#8a6d0b;font-weight:600;font-size:.95rem}
+.title h2{color:var(--green);font-size:clamp(1.4rem,5.6vw,2.15rem)}
+.title::after{content:"❖";display:block;margin-top:4px;color:var(--gold);font-size:1.15rem;line-height:1.2}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.card h3{color:var(--green);font-size:1.12rem;margin-bottom:8px}
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
 
-/* প্রধান শিক্ষক */
-.head-msg{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:center;border-left:6px solid var(--gold)}
-.photo{width:180px;height:180px;border-radius:50%;margin:0 auto 12px;border:4px solid var(--gold);background:var(--green-soft);display:grid;place-items:center;font-size:4rem;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover}
-.teacher{text-align:center;transition:.25s}
-.teacher:hover{transform:translateY(-6px)}
-.teacher .photo{width:110px;height:110px;font-size:2.6rem}
-.role{color:#8a6d0b;font-weight:600}
+/* পরিচিতি */
+.intro p{margin-bottom:12px}
+.facts{display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--line)}
+.facts dt,.facts dd{padding:9px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-weight:600;color:var(--green);padding-right:16px}
+.aims{margin-top:20px}
+.aims .card{border-top:4px solid var(--gold);text-align:center}
+.icon{width:58px;height:58px;margin:0 auto 10px;border-radius:50% 50% 14px 14px;background:var(--green);display:grid;place-items:center;font-size:1.6rem}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;list-style:none;margin-top:12px}
+.features li,.list li{position:relative;padding-left:26px}
+.features li::before,.list li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+.list{list-style:none}
+.list li{padding-block:3px}
+/* বাণী */
+.message{display:grid;grid-template-columns:260px 1fr;padding:0;overflow:hidden}
+.person{background:linear-gradient(160deg,var(--green),var(--green-dark));color:#fff;text-align:center;padding:30px 18px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px}
+.avatar{width:130px;height:130px;flex:none;border-radius:50%;border:4px solid var(--gold);background:#fff;overflow:hidden;display:grid;place-items:center}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar svg{width:70%;height:70%;fill:#a9c8b8}
+.quote{padding:30px}
+.quote p{margin-bottom:12px}
+.sign{text-align:right;color:var(--green);font-weight:600}
+
+/* শিক্ষক */
+.teachers{grid-template-columns:repeat(4,1fr)}
+.teacher{text-align:center;padding:0;overflow:hidden}
+.teacher .band{height:62px;background:linear-gradient(135deg,var(--green),var(--green-dark));border-bottom:3px solid var(--gold)}
+.teacher .avatar{width:96px;height:96px;margin:-48px auto 8px;position:relative}
+.teacher .body{padding:0 14px 20px}
+.teacher p{margin-top:6px}
 
 /* নোটিশ */
-.notices{max-width:850px;margin:auto;display:grid;gap:14px}
-.notice{background:#fff;border-radius:12px;box-shadow:var(--shadow);border-left:5px solid var(--green)}
-.notice summary{cursor:pointer;padding:15px 18px;font-weight:600;list-style:none}
+.notices{max-width:860px;margin:auto;display:grid;gap:12px}
+.notice{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;box-shadow:var(--shadow)}
+.notice summary{display:flex;gap:14px;align-items:center;cursor:pointer;padding:14px 16px;list-style:none}
 .notice summary::-webkit-details-marker{display:none}
-.notice small{display:block;color:var(--muted);font-weight:400}
-.notice div{padding:0 18px 16px}
-.badge{background:var(--gold);color:var(--green-dark);border-radius:20px;padding:0 9px;font-size:.75rem;margin-left:6px}
+.notice summary>span:nth-child(2){flex:1;min-width:0;font-weight:600}
+.notice small{display:block;font-weight:400;color:var(--muted);margin-top:3px}
+.num{flex:none;width:42px;height:42px;border-radius:12px;background:var(--green);color:var(--gold-light);display:grid;place-items:center;font-weight:700}
+.plus{flex:none;font-size:1.5rem;color:var(--green)}
+.notice[open] .plus{transform:rotate(45deg)}
+.notice .detail{padding:12px 16px 16px;border-top:1px dashed var(--line);white-space:pre-line}
 
-/* টেবিল */
-.table-wrap{overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow)}
-table{width:100%;border-collapse:collapse;background:#fff;min-width:480px}
-th,td{padding:12px 14px;text-align:center;border-bottom:1px solid #e3eee8}
+/* ভর্তি */
+.steps .card{border-top:4px solid var(--green)}
+.cta{margin-top:24px;background:linear-gradient(120deg,var(--green-dark),var(--green));color:#fff;border-radius:var(--radius);padding:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+
+/* ফলাফল */
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+th,td{padding:13px 10px;text-align:center;border-bottom:1px solid var(--line)}
 th{background:var(--green);color:var(--gold-light)}
-tbody tr:nth-child(even){background:#f6fbf8}
-.note{background:#fff8e1;border:1px dashed var(--gold);border-radius:10px;padding:10px 14px;margin-bottom:18px;text-align:center;font-size:.95rem}
-ul.check{list-style:none}
-ul.check li{padding:5px 0 5px 28px;position:relative}
-ul.check li::before{content:"✔";position:absolute;left:0;color:var(--gold);font-weight:700}
 .center{text-align:center;margin-top:24px}
-.btn-green{background:var(--green);color:#fff;border-color:var(--green)}
 
 /* গ্যালারি */
-.gallery{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
-.tile{position:relative;aspect-ratio:4/3;border:0;border-radius:14px;overflow:hidden;cursor:pointer;font:inherit;color:#fff;background:linear-gradient(145deg,var(--green),var(--green-dark))}
-.tile img{width:100%;height:100%;object-fit:cover;transition:.35s}
-.tile:hover img{transform:scale(1.07)}
-.tile .icon{font-size:3.4rem}
-.tile span.cap{position:absolute;inset:auto 0 0 0;background:rgba(3,35,22,.8);padding:7px}
-dialog{margin:auto;border:3px solid var(--gold);border-radius:14px;padding:14px;width:min(800px,94vw);text-align:center}
+.tile{display:flex;flex-direction:column;border:1px solid var(--line);background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font:inherit;color:inherit;cursor:pointer}
+.tile .frame{width:100%;aspect-ratio:4/3;display:grid;place-items:center;align-content:center;background:linear-gradient(145deg,var(--green),var(--green-dark));color:var(--gold-light);font-size:.9rem;overflow:hidden}
+.tile .frame b{font-size:2.8rem;font-weight:400}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile>span:last-child{padding:10px;font-weight:600;color:var(--green)}
+dialog{margin:auto;width:min(820px,94vw);max-height:92vh;border:3px solid var(--gold);border-radius:16px;padding:14px;text-align:center}
 dialog::backdrop{background:rgba(0,0,0,.82)}
-dialog img{margin:0 auto 10px;max-height:70vh}
+dialog img{display:block;margin:0 auto 10px;max-height:65vh}
 
 /* যোগাযোগ */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.contact p{margin-bottom:10px;overflow-wrap:anywhere}
+.info{list-style:none}
+.info li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.info li:last-child{border:0}
+.info i{flex:none;width:42px;height:42px;border-radius:12px;background:var(--green-soft);display:grid;place-items:center;font-style:normal}
+.info div{min-width:0;overflow-wrap:anywhere}
+.info b{display:block;color:var(--green)}
 form{display:grid;gap:12px}
-input,textarea{width:100%;font:inherit;padding:11px 14px;border:1px solid #bcd4c6;border-radius:10px}
-input:focus,textarea:focus{outline:2px solid var(--gold)}
-iframe{width:100%;height:320px;border:0;border-radius:var(--radius);margin-top:24px;box-shadow:var(--shadow)}
+label{display:grid;gap:4px;font-weight:500}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:10px 14px;border:1px solid #b8d2c3;border-radius:12px;background:#fff}
+input:focus,textarea:focus{outline:3px solid var(--gold-light);border-color:var(--gold)}
+iframe{display:block;width:100%;height:320px;border:0;border-radius:var(--radius);margin-top:24px;box-shadow:var(--shadow)}
 
 /* ফুটার */
-footer{background:var(--green-dark);color:#dcebe3;padding:46px 0 18px;border-top:5px solid var(--gold)}
-footer h3{color:var(--gold-light);margin-bottom:10px;font-size:1.1rem}
+footer{background:var(--green-dark);color:#d5e8dd;padding:48px 0 20px;border-top:5px solid var(--gold)}
+footer h3{color:var(--gold-light);font-size:1.08rem;margin-bottom:10px}
 footer ul{list-style:none}
+footer li a{display:inline-block;padding:3px 0}
 footer a:hover{color:var(--gold-light)}
 .copy{text-align:center;border-top:1px solid rgba(255,255,255,.18);margin-top:28px;padding-top:16px;font-size:.9rem}
-#top{position:fixed;right:16px;bottom:16px;width:46px;height:46px;border-radius:50%;border:2px solid #fff;background:var(--gold);font-size:1.3rem;cursor:pointer;display:none;z-index:40}
+#top{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:var(--gold);color:var(--green-dark);font-size:1.3rem;cursor:pointer;z-index:40;box-shadow:var(--shadow);visibility:hidden}
+#top.show{visibility:visible}
 
-/* মোবাইল */
-@media (max-width:900px){
-  .menu-btn{display:block;margin:9px 0 9px auto}
-  nav .container{flex-direction:column;align-items:stretch}
-  .menu{display:none;flex-direction:column;padding-bottom:10px;max-height:75vh;overflow-y:auto;flex-wrap:nowrap}
-  .menu.open{display:flex}
-  .menu a{padding:9px 6px;border-bottom:1px solid rgba(255,255,255,.12)}
-  .two,.contact,.head-msg{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
+/* ট্যাবলেট ও মোবাইল */
+@media (max-width:960px){
+  .navbar{display:flex;justify-content:space-between;align-items:center;min-height:56px;gap:10px;color:var(--gold-light);font-weight:600}
+  .navbar button{flex:none;background:var(--gold);color:var(--green-dark);border:0;border-radius:10px;font:inherit;font-weight:700;padding:5px 16px;cursor:pointer}
+  .menu{display:none;grid-template-columns:1fr 1fr;gap:8px;padding:4px 0 14px;max-height:calc(100vh - 60px);overflow-y:auto}
+  .menu.open{display:grid}
+  .menu a{height:100%;text-align:center;border:1px solid rgba(243,223,155,.35);border-radius:10px;padding:8px}
+  .split,.message{grid-template-columns:1fr}
+  .teachers,.grid.gallery{grid-template-columns:repeat(2,1fr)}
+  .grid,.features{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
 }
-@media (max-width:520px){
-  .brand{justify-content:flex-start;text-align:left;gap:12px}
-  .logo{width:58px;height:58px;font-size:.75rem}
-  .brand p{font-size:.82rem}
+@media (max-width:640px){
   section{padding:48px 0}
-  .two p{text-align:left}
-  table{min-width:0;font-size:.85rem}
-  th,td{padding:10px 4px}
+  .topbar .container{justify-content:center;text-align:center}
+  .brand{justify-content:flex-start;gap:12px}
+  .logo{width:68px;height:68px}
+  .brand p{font-size:.82rem}
+  .hero{padding:44px 0 96px}
+  .grid,.features{grid-template-columns:1fr}
+  .teachers,.grid.gallery{grid-template-columns:repeat(2,1fr)}
+  .stats{gap:10px}
+  .card,.quote{padding:18px}
+  .message,.teacher{padding:0}
+  .btns .btn,.cta .btn,.center .btn,form .btn{width:100%}
+  /* ফলাফল টেবিল মোবাইলে কার্ড আকারে */
+  table,tbody,tr,td{display:block}
+  table{background:none;box-shadow:none;border-radius:0}
+  thead{display:none}
+  tr{background:#fff;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:14px;margin-bottom:14px;box-shadow:var(--shadow)}
+  td{display:flex;justify-content:space-between;gap:12px;text-align:right;padding:9px 16px}
+  td::before{content:attr(data-label);font-weight:600;color:var(--green);text-align:left}
+}
+@media (max-width:380px){
+  .teachers,.grid.gallery{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<!-- ========== হেডার ========== -->
 <div class="topbar"><div class="container"><span>📍 জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ</span><span id="today"></span></div></div>
+
 <header class="masthead" id="home">
   <div class="container brand">
-    <div class="logo" id="logo">লোগো</div>
+    <!-- লোগো placeholder: আসল লোগো বসাতে নিচের SITE.logo তে ফাইলের নাম লিখুন -->
+    <div class="logo" id="logo">
+      <svg viewBox="0 0 120 120" role="img" aria-label="মাদ্রাসার নমুনা লোগো">
+        <circle cx="60" cy="60" r="58" fill="#063d27" stroke="#c9a227" stroke-width="3"/>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#f3df9b" stroke-width="1.5" stroke-dasharray="2 4"/>
+        <path d="M60 15a8 8 0 1 0 7 12a6.500 6.500 0 1 1-7-12z" fill="#f3df9b"/>
+        <path d="M60 32C58 42 38 47 38 62v12h44V62C82 47 62 42 60 32z" fill="#c9a227"/>
+        <path d="M54 74V64q0-6 6-10q6 4 6 10v10z" fill="#063d27"/>
+        <path d="M27 49l4-7 4 7v25h-8zM85 49l4-7 4 7v25h-8z" fill="#f3df9b"/>
+        <path d="M24 78q19-5 36 6q17-11 36-6v17q-19-5-36 6q-17-11-36-6z" fill="#fff"/>
+        <path d="M60 84v17M31 84q12-1 22 4M89 84q-12-1-22 4" fill="none" stroke="#0b5d3b" stroke-width="1.6"/>
+      </svg>
+    </div>
     <div>
       <h1>পলিয়ানপুর দাখিল মাদ্রাসা</h1>
-      <p>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ • স্থাপিত: ১৯৯৭ ইং</p>
+      <p>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ<br>প্রতিষ্ঠিত: ১৯৯৭</p>
     </div>
   </div>
 </header>
 
 <nav aria-label="প্রধান মেনু">
   <div class="container">
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">☰ মেনু</button>
+    <div class="navbar"><span>প্রধান মেনু</span><button type="button" id="menuBtn" aria-expanded="false" aria-controls="menu">☰ মেনু</button></div>
     <ul class="menu" id="menu">
       <li><a href="#home">হোম</a></li>
       <li><a href="#about">পরিচিতি</a></li>
-      <li><a href="#headmaster">প্রধান শিক্ষকের বাণী</a></li>
-      <li><a href="#teachers">শিক্ষকমণ্ডলী</a></li>
+      <li><a href="#headmaster">বাণী</a></li>
+      <li><a href="#teachers">শিক্ষকবৃন্দ</a></li>
       <li><a href="#notice">নোটিশ</a></li>
       <li><a href="#admission">ভর্তি</a></li>
       <li><a href="#result">ফলাফল</a></li>
@@ -187,158 +250,110 @@ footer a:hover{color:var(--gold-light)}
 </nav>
 
 <main>
-<!-- ========== হিরো ========== -->
 <div class="hero">
   <div class="container">
     <div class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-    <h2>আসসালামু আলাইকুম<br>পলিয়ানপুর দাখিল মাদ্রাসায় স্বাগতম</h2>
-    <p>দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে সৎ, যোগ্য ও আদর্শ মানুষ গড়ার প্রত্যয়ে ১৯৯৭ সাল থেকে আমাদের পথচলা।</p>
-    <a href="#admission" class="btn btn-gold">ভর্তি তথ্য</a>
-    <a href="#notice" class="btn btn-line">সর্বশেষ নোটিশ</a>
+    <div class="since">প্রতিষ্ঠিত ১৯৯৭</div>
+    <h2>আসসালামু আলাইকুম<br><span>পলিয়ানপুর দাখিল মাদ্রাসায়</span> স্বাগতম</h2>
+    <p id="welcome"></p>
+    <div class="btns">
+      <a href="#admission" class="btn gold">ভর্তি তথ্য</a>
+      <a href="#notice" class="btn">সর্বশেষ নোটিশ</a>
+    </div>
   </div>
-  <svg class="skyline" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V45Q150 5 300 45Q450 5 600 45Q750 5 900 45Q1050 5 1200 45V60Z"/></svg>
+  <svg class="arches" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V48Q120 40 150 8Q180 40 300 48Q420 40 450 8Q480 40 600 48Q720 40 750 8Q780 40 900 48Q1020 40 1050 8Q1080 40 1200 48V60Z"/></svg>
 </div>
 
 <div class="container stats" id="stats"></div>
 
-<!-- ========== পরিচিতি ========== -->
 <section id="about">
   <div class="container">
-    <div class="title"><h2>মাদ্রাসা পরিচিতি</h2><p>আমাদের ইতিহাস, লক্ষ্য ও উদ্দেশ্য</p></div>
-    <div class="two">
-      <div>
-        <p>পলিয়ানপুর দাখিল মাদ্রাসা ঝিনাইদহ জেলার মহেশপুর উপজেলার জিন্নাহ নগরে অবস্থিত একটি দ্বীনি শিক্ষা প্রতিষ্ঠান। ১৯৯৭ সালে স্থানীয় শিক্ষানুরাগী ও ধর্মপ্রাণ মানুষের উদ্যোগে প্রতিষ্ঠানটির যাত্রা শুরু হয়।</p>
-        <p>কুরআন-হাদিসের শিক্ষার পাশাপাশি বাংলা, ইংরেজি, গণিত, বিজ্ঞান ও তথ্যপ্রযুক্তি শিক্ষার মাধ্যমে শিক্ষার্থীদের যুগোপযোগী করে গড়ে তোলাই আমাদের লক্ষ্য।</p>
-        <p>শৃঙ্খলা, নৈতিকতা ও আদব-কায়দার চর্চা আমাদের শিক্ষা কার্যক্রমের অবিচ্ছেদ্য অংশ।</p>
-      </div>
-      <div class="card">
-        <h3>আমাদের বৈশিষ্ট্য</h3>
-        <ul class="check">
-          <li>সহিহ কুরআন তিলাওয়াত শিক্ষা</li>
-          <li>অভিজ্ঞ ও আন্তরিক শিক্ষকমণ্ডলী</li>
-          <li>নিয়মিত শ্রেণি পরীক্ষা ও মূল্যায়ন</li>
-          <li>নৈতিক ও চারিত্রিক শিক্ষা</li>
-          <li>সাংস্কৃতিক ও ক্রীড়া কার্যক্রম</li>
-          <li>নিরাপদ ও মনোরম পরিবেশ</li>
-        </ul>
-      </div>
+    <div class="title"><small>আমাদের সম্পর্কে</small><h2>প্রতিষ্ঠান পরিচিতি</h2></div>
+    <div class="split">
+      <div class="card intro"><h3>আমাদের কথা</h3><div id="intro"></div></div>
+      <div class="card"><h3>এক নজরে</h3><dl class="facts" id="facts"></dl></div>
     </div>
+    <div class="grid aims" id="aims"></div>
+    <div class="card aims"><h3>আমাদের বৈশিষ্ট্য</h3><span class="sample" data-sample="features">নমুনা লেখা, যাচাই করে বদলান</span><ul class="features" id="features"></ul></div>
   </div>
 </section>
 
-<!-- ========== প্রধান শিক্ষক ========== -->
 <section id="headmaster" class="alt">
   <div class="container">
-    <div class="title"><h2>প্রধান শিক্ষকের বাণী</h2></div>
-    <div class="card head-msg">
-      <div style="text-align:center">
-        <div class="photo" id="headPhoto">👳</div>
-        <h3 id="headName"></h3>
-        <div class="role">প্রধান শিক্ষক / সুপারিনটেনডেন্ট</div>
-      </div>
-      <div>
-        <p><strong>আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ।</strong></p>
-        <p>সকল প্রশংসা মহান আল্লাহ তাআলার, এবং দরুদ ও সালাম প্রিয় নবী হযরত মুহাম্মদ (সা.)-এর প্রতি।</p>
-        <p>শিক্ষা মানুষকে আলোকিত করে, আর দ্বীনি শিক্ষা সেই আলোকে সঠিক পথে পরিচালিত করে। আমরা চাই আমাদের প্রতিটি শিক্ষার্থী জ্ঞান, চরিত্র ও মানবিকতায় সমৃদ্ধ হয়ে দেশ ও জাতির সেবায় আত্মনিয়োগ করুক।</p>
-        <p>এ মহৎ কাজে অভিভাবক, এলাকাবাসী ও শুভাকাঙ্ক্ষীদের দোয়া ও সহযোগিতা কামনা করছি।</p>
-      </div>
-    </div>
+    <div class="title"><small>শুভেচ্ছা বার্তা</small><h2>প্রধান শিক্ষকের বাণী</h2></div>
+    <article class="card message">
+      <div class="person"><div class="avatar" id="headPhoto"></div><h3 id="headName" style="color:#fff"></h3><div id="headRole"></div></div>
+      <div class="quote"><span class="sample" data-sample="message">নমুনা বাণী, অনুমোদিত বাণী বসান</span><div id="headMsg"></div><p class="sign">— <span id="headSign"></span></p></div>
+    </article>
   </div>
 </section>
 
-<!-- ========== শিক্ষক ========== -->
 <section id="teachers">
   <div class="container">
-    <div class="title"><h2>আমাদের শিক্ষকমণ্ডলী</h2><p>জ্ঞান ও আদর্শের পথপ্রদর্শক</p></div>
-    <div class="grid" id="teacherList"></div>
+    <div class="title"><small>জ্ঞানের পথপ্রদর্শক</small><h2>শিক্ষকবৃন্দ</h2></div>
+    <div class="grid teachers" id="teacherList"></div>
   </div>
 </section>
 
-<!-- ========== নোটিশ ========== -->
 <section id="notice" class="alt">
   <div class="container">
-    <div class="title"><h2>সর্বশেষ নোটিশ</h2><p>বিস্তারিত দেখতে নোটিশে চাপ দিন</p></div>
+    <div class="title"><small>বিস্তারিত দেখতে চাপ দিন</small><h2>নোটিশ বোর্ড</h2></div>
     <div class="notices" id="noticeList"></div>
   </div>
 </section>
 
-<!-- ========== ভর্তি ========== -->
 <section id="admission">
   <div class="container">
-    <div class="title"><h2>ভর্তি তথ্য</h2><p>শিক্ষাবর্ষ ২০২৭</p></div>
-    <div class="grid">
-      <div class="card"><h3>📚 শ্রেণিসমূহ</h3>
-        <ul class="check"><li>ইবতেদায়ি: ১ম – ৫ম শ্রেণি</li><li>দাখিল: ৬ষ্ঠ – ৯ম শ্রেণি</li><li>আসন খালি থাকা সাপেক্ষে ভর্তি</li></ul></div>
-      <div class="card"><h3>📄 প্রয়োজনীয় কাগজপত্র</h3>
-        <ul class="check"><li>অনলাইন জন্ম নিবন্ধনের কপি</li><li>পাসপোর্ট সাইজ ছবি ৩ কপি</li><li>পিতা-মাতার জাতীয় পরিচয়পত্রের কপি</li><li>পূর্ববর্তী প্রতিষ্ঠানের ছাড়পত্র (প্রযোজ্য ক্ষেত্রে)</li></ul></div>
-      <div class="card"><h3>📝 ভর্তি প্রক্রিয়া</h3>
-        <ul class="check"><li>অফিস থেকে ভর্তি ফরম সংগ্রহ</li><li>ফরম পূরণ করে কাগজপত্রসহ জমা</li><li>প্রয়োজনে মৌখিক মূল্যায়ন</li><li>ভর্তি নিশ্চিতকরণ</li></ul></div>
-    </div>
-    <div class="center"><a href="#contact" class="btn btn-green">ভর্তির জন্য যোগাযোগ করুন</a></div>
+    <div class="title"><small>শিক্ষাবর্ষ: <span id="session"></span></small><h2>ভর্তি তথ্য</h2></div>
+    <div style="text-align:center"><span class="sample" data-sample="admission">নমুনা তথ্য, কর্তৃপক্ষের সিদ্ধান্ত অনুযায়ী বদলান</span></div>
+    <div class="grid steps" id="admissionList"></div>
+    <div class="cta"><div><h3>ভর্তি সংক্রান্ত তথ্য জানতে চান?</h3><p>মাদ্রাসা অফিসে যোগাযোগ করুন।</p></div><a href="#contact" class="btn gold">যোগাযোগ করুন</a></div>
   </div>
 </section>
 
-<!-- ========== ফলাফল ========== -->
 <section id="result" class="alt">
   <div class="container">
-    <div class="title"><h2>একাডেমিক ফলাফল</h2><p>দাখিল পরীক্ষার বছরভিত্তিক ফলাফল</p></div>
-    <div class="note" id="resultNote">⚠️ নিচের সংখ্যাগুলো শুধু নমুনা। প্রকৃত ফলাফল এখনো যোগ করা হয়নি।</div>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>সাল</th><th>পরীক্ষার্থী</th><th>উত্তীর্ণ</th><th>জিপিএ-৫</th><th>পাসের হার</th></tr></thead>
-        <tbody id="resultBody"></tbody>
-      </table>
-    </div>
-    <div class="center"><a class="btn btn-green" href="http://www.educationboardresults.gov.bd" target="_blank" rel="noopener">সরকারি ওয়েবসাইটে ফলাফল দেখুন ↗</a></div>
+    <div class="title"><small>দাখিল পরীক্ষা</small><h2>একাডেমিক ফলাফল</h2></div>
+    <table>
+      <thead><tr><th>সাল</th><th>পরীক্ষার্থী</th><th>উত্তীর্ণ</th><th>জিপিএ-৫</th><th>পাসের হার</th></tr></thead>
+      <tbody id="resultBody"></tbody>
+    </table>
+    <div class="center"><a class="btn green" href="http://www.educationboardresults.gov.bd" target="_blank" rel="noopener">সরকারি ওয়েবসাইটে ফলাফল দেখুন ↗</a></div>
   </div>
 </section>
 
-<!-- ========== গ্যালারি ========== -->
 <section id="gallery">
   <div class="container">
-    <div class="title"><h2>ফটো গ্যালারি</h2><p>আমাদের কার্যক্রমের কিছু মুহূর্ত</p></div>
-    <div class="gallery" id="galleryList"></div>
+    <div class="title"><small>স্মৃতির পাতা থেকে</small><h2>ফটো গ্যালারি</h2></div>
+    <div class="grid gallery" id="galleryList"></div>
   </div>
 </section>
-<dialog id="lightbox">
-  <img id="lbImg" alt=""><p id="lbCap"></p>
-  <button class="btn btn-green" id="lbClose">বন্ধ করুন</button>
-</dialog>
+<dialog id="lightbox"><img id="lbImg" alt=""><p id="lbCap"></p><button type="button" class="btn green" id="lbClose">বন্ধ করুন</button></dialog>
 
-<!-- ========== যোগাযোগ ========== -->
 <section id="contact" class="alt">
   <div class="container">
-    <div class="title"><h2>যোগাযোগ</h2><p>যেকোনো তথ্যের জন্য আমাদের সাথে যোগাযোগ করুন</p></div>
-    <div class="contact">
-      <div class="card">
-        <h3>ঠিকানা</h3>
-        <p>📍 পলিয়ানপুর দাখিল মাদ্রাসা<br>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ, বাংলাদেশ</p>
-        <p>📞 মোবাইল: <a id="phone"></a></p>
-        <p>✉️ ইমেইল: <a id="email"></a></p>
-        <p>🏫 EIIN: <span id="eiin"></span></p>
-        <p>🕘 অফিস সময়: <span id="hours"></span></p>
-      </div>
-      <div class="card">
-        <h3>বার্তা পাঠান</h3>
+    <div class="title"><small>আমরা আছি আপনার পাশে</small><h2>যোগাযোগ</h2></div>
+    <div class="split">
+      <div class="card"><h3>যোগাযোগের তথ্য</h3><ul class="info" id="contactList"></ul></div>
+      <div class="card"><h3>বার্তা পাঠান</h3>
         <form id="form">
-          <input name="name" placeholder="আপনার নাম" aria-label="আপনার নাম" required>
-          <input name="mobile" type="tel" placeholder="মোবাইল নম্বর" aria-label="মোবাইল নম্বর" required>
-          <textarea name="msg" rows="4" placeholder="আপনার বার্তা লিখুন" aria-label="আপনার বার্তা" required></textarea>
-          <button class="btn btn-green" type="submit">ইমেইলে পাঠান</button>
+          <label>আপনার নাম<input name="name" required></label>
+          <label>মোবাইল নম্বর<input name="mobile" type="tel" required></label>
+          <label>বার্তা<textarea name="msg" rows="4" required></textarea></label>
+          <button class="btn green" type="submit">ইমেইলে পাঠান</button>
           <small id="formMsg" role="status">বাটনে চাপলে আপনার ইমেইল অ্যাপ খুলবে।</small>
         </form>
       </div>
     </div>
-    <iframe title="মানচিত্র" loading="lazy" src="https://maps.google.com/maps?q=Jinnah%20Nagar%2C%20Maheshpur%2C%20Jhenaidah%2C%20Bangladesh&z=13&output=embed"></iframe>
+    <iframe title="জিন্নাহ নগর, মহেশপুরের মানচিত্র" loading="lazy" src="https://maps.google.com/maps?q=Jinnah%20Nagar%2C%20Maheshpur%2C%20Jhenaidah%2C%20Bangladesh&z=13&output=embed"></iframe>
   </div>
 </section>
 </main>
 
-<!-- ========== ফুটার ========== -->
 <footer>
   <div class="container">
     <div class="grid">
-      <div><h3>পলিয়ানপুর দাখিল মাদ্রাসা</h3><p>দ্বীনি ও আধুনিক শিক্ষার সমন্বয়ে আদর্শ মানুষ গড়ার প্রতিষ্ঠান। স্থাপিত: ১৯৯৭</p></div>
+      <div><h3>পলিয়ানপুর দাখিল মাদ্রাসা</h3><p>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ<br>প্রতিষ্ঠিত: ১৯৯৭</p></div>
       <div><h3>দ্রুত লিংক</h3><ul><li><a href="#about">পরিচিতি</a></li><li><a href="#notice">নোটিশ</a></li><li><a href="#admission">ভর্তি</a></li><li><a href="#result">ফলাফল</a></li></ul></div>
       <div><h3>গুরুত্বপূর্ণ ওয়েবসাইট</h3><ul>
         <li><a href="http://www.bmeb.gov.bd" target="_blank" rel="noopener">মাদ্রাসা শিক্ষা বোর্ড</a></li>
@@ -348,46 +363,215 @@ footer a:hover{color:var(--gold-light)}
     <div class="copy">© <span id="year"></span> পলিয়ানপুর দাখিল মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত।</div>
   </div>
 </footer>
-<button id="top" aria-label="উপরে যান">↑</button>
-
+<button type="button" id="top" aria-label="উপরে যান">↑</button>
 <script>
-/* =====================================================
-   ✏️ সহজ সম্পাদনা: নিচের SITE অংশের লেখা বদলান।
-   উদ্ধৃতি চিহ্ন " " এবং কমা , মুছবেন না।
-   ছবি যোগ করতে ছবির ফাইল আপলোড করে নাম লিখুন, যেমন "logo.jpg"
-   ===================================================== */
+/* =========================================================
+   ✏️ সম্পাদনা: শুধু নিচের SITE অংশ বদলান।
+   - [ ] বন্ধনীর লেখা হলো খালি ঘর। বন্ধনীসহ মুছে আসল তথ্য লিখুন।
+   - উদ্ধৃতি চিহ্ন " " এবং কমা , মুছবেন না।
+   - ছবির জন্য ফাইল আপলোড করে নাম লিখুন, যেমন "logo.png"
+   - "নমুনা" চিহ্ন সরাতে sample অংশে true কে false করুন।
+   ========================================================= */
 const SITE = {
   logo: "",
-  phone: "০১XXXXXXXXX",
-  email: "example@gmail.com",
-  eiin: "XXXXXX",
-  hours: "শনিবার – বৃহস্পতিবার, সকাল ১০টা – বিকাল ৪টা",
-  headName: "(প্রধান শিক্ষকের নাম)",
-  headPhoto: "",
+  sample: { features: true, message: true, admission: true },
+
+  welcome: "দ্বীনি ও সাধারণ শিক্ষার সমন্বয়ে জ্ঞান ও নৈতিকতার পথে আমাদের পথচলা।",
 
   stats: [
     ["১৯৯৭", "প্রতিষ্ঠার সাল"],
-    ["০০০", "শিক্ষার্থী"],
-    ["০০", "শিক্ষক ও কর্মচারী"],
-    ["১০", "শ্রেণি"]
+    ["[সংখ্যা]", "শিক্ষার্থী"],
+    ["[সংখ্যা]", "শিক্ষক ও কর্মচারী"],
+    ["[সংখ্যা]", "শ্রেণি"]
   ],
 
+  intro: [
+    "পলিয়ানপুর দাখিল মাদ্রাসা ঝিনাইদহ জেলার মহেশপুরের জিন্নাহ নগরে অবস্থিত একটি শিক্ষা প্রতিষ্ঠান। এটি ১৯৯৭ সালে প্রতিষ্ঠিত।",
+    "[প্রতিষ্ঠানের ইতিহাস লিখুন: কারা, কীভাবে প্রতিষ্ঠা করেছেন]",
+    "[প্রতিষ্ঠানের বর্তমান কার্যক্রম ও অর্জন লিখুন]"
+  ],
+
+  facts: [
+    ["প্রতিষ্ঠিত", "১৯৯৭"],
+    ["ঠিকানা", "জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ"],
+    ["EIIN", "[EIIN নম্বর]"],
+    ["এমপিও কোড", "[এমপিও কোড]"],
+    ["সভাপতি", "[সভাপতির নাম]"]
+  ],
+
+  aims: [
+    { icon: "🎯", title: "লক্ষ্য", text: "জ্ঞান, চরিত্র ও মানবিকতায় সমৃদ্ধ আদর্শ মানুষ গড়ে তোলা।" },
+    { icon: "🔭", title: "দৃষ্টিভঙ্গি", text: "দ্বীনি মূল্যবোধ ও যুগোপযোগী শিক্ষার সুন্দর সমন্বয়।" },
+    { icon: "🤝", title: "মূল্যবোধ", text: "সততা, শৃঙ্খলা, আদব ও পরস্পরের প্রতি সম্মান।" }
+  ],
+
+  features: ["কুরআন তিলাওয়াত শিক্ষা", "নৈতিক ও চারিত্রিক শিক্ষা", "নিয়মিত পাঠ মূল্যায়ন", "শৃঙ্খলাপূর্ণ পরিবেশ", "সাংস্কৃতিক কার্যক্রম", "ক্রীড়া কার্যক্রম"],
+
+  head: {
+    name: "[প্রধান শিক্ষকের নাম]",
+    role: "সুপারিনটেনডেন্ট / প্রধান শিক্ষক",
+    photo: "",
+    // প্রতিটি অনুচ্ছেদ আলাদা উদ্ধৃতির ভেতরে লিখুন
+    message: [
+      "আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ।",
+      "সকল প্রশংসা মহান আল্লাহ তাআলার, এবং দরুদ ও সালাম প্রিয় নবী হযরত মুহাম্মদ (সা.)-এর প্রতি।",
+      "শিক্ষা মানুষকে আলোকিত করে, আর দ্বীনি শিক্ষা সেই আলোকে সঠিক পথে পরিচালিত করে। আমরা চাই আমাদের প্রতিটি শিক্ষার্থী জ্ঞান ও চরিত্রে সমৃদ্ধ হয়ে দেশ ও জাতির সেবা করুক।",
+      "অভিভাবক, এলাকাবাসী ও শুভাকাঙ্ক্ষীদের দোয়া ও সহযোগিতা কামনা করছি।"
+    ]
+  },
+
+  // শিক্ষক যোগ বা বাদ দিতে একটি পুরো লাইন কপি বা মুছুন
   teachers: [
-    { name: "(শিক্ষকের নাম)", role: "সহকারী সুপার", subject: "আরবি", photo: "" },
-    { name: "(শিক্ষকের নাম)", role: "সহকারী মৌলভী", subject: "কুরআন ও হাদিস", photo: "" },
-    { name: "(শিক্ষকের নাম)", role: "সহকারী শিক্ষক", subject: "বাংলা", photo: "" },
-    { name: "(শিক্ষকের নাম)", role: "সহকারী শিক্ষক", subject: "ইংরেজি", photo: "" },
-    { name: "(শিক্ষকের নাম)", role: "সহকারী শিক্ষক", subject: "গণিত", photo: "" },
-    { name: "(শিক্ষকের নাম)", role: "সহকারী শিক্ষক", subject: "বিজ্ঞান ও আইসিটি", photo: "" }
+    { name: "[শিক্ষকের নাম]", role: "[পদবি]", subject: "[বিষয়]", photo: "" },
+    { name: "[শিক্ষকের নাম]", role: "[পদবি]", subject: "[বিষয়]", photo: "" },
+    { name: "[শিক্ষকের নাম]", role: "[পদবি]", subject: "[বিষয়]", photo: "" },
+    { name: "[শিক্ষকের নাম]", role: "[পদবি]", subject: "[বিষয়]", photo: "" }
   ],
 
   // নতুন নোটিশ সবার উপরে যোগ করুন
   notices: [
-    { title: "২০২৭ শিক্ষাবর্ষে ভর্তি (নমুনা নোটিশ)", date: "২৫ নভেম্বর ২০২৬", text: "ভর্তি ফরম অফিস থেকে সংগ্রহ করা যাবে। বিস্তারিত জানতে অফিসে যোগাযোগ করুন।", isNew: true },
-    { title: "বার্ষিক পরীক্ষা (নমুনা নোটিশ)", date: "২০ নভেম্বর ২০২৬", text: "সকল শিক্ষার্থীকে পরীক্ষার রুটিন অনুযায়ী যথাসময়ে উপস্থিত থাকতে বলা হলো।", isNew: true },
-    { title: "অভিভাবক সমাবেশ (নমুনা নোটিশ)", date: "১০ নভেম্বর ২০২৬", text: "মাদ্রাসা প্রাঙ্গণে অভিভাবক সমাবেশ অনুষ্ঠিত হবে। সকল অভিভাবক আমন্ত্রিত।", isNew: false }
+    { title: "[নোটিশের শিরোনাম]", date: "[তারিখ]", text: "[নোটিশের বিস্তারিত লিখুন]" },
+    { title: "[নোটিশের শিরোনাম]", date: "[তারিখ]", text: "[নোটিশের বিস্তারিত লিখুন]" },
+    { title: "[নোটিশের শিরোনাম]", date: "[তারিখ]", text: "[নোটিশের বিস্তারিত লিখুন]" }
   ],
 
-  // প্রকৃত ফলাফল বসানোর পর resultIsSample: false করুন
-  resultIsSample: true,
-  results:
+  session: "[সাল]",
+  admission: [
+    { icon: "📚", title: "শ্রেণিসমূহ", items: ["[ভর্তিযোগ্য শ্রেণি]", "[আসন সংখ্যা]", "[ভর্তির সময়সীমা]"] },
+    { icon: "📄", title: "প্রয়োজনীয় কাগজপত্র", items: ["জন্ম নিবন্ধনের কপি", "পাসপোর্ট সাইজ ছবি", "অভিভাবকের পরিচয়পত্রের কপি", "ছাড়পত্র (প্রযোজ্য ক্ষেত্রে)"] },
+    { icon: "📝", title: "ভর্তি প্রক্রিয়া", items: ["ভর্তি ফরম সংগ্রহ", "ফরম পূরণ ও জমা", "কাগজপত্র যাচাই", "ভর্তি নিশ্চিতকরণ"] }
+  ],
+
+  // উদাহরণ (বাংলা বা ইংরেজি সংখ্যা): { year: "সাল", total: "পরীক্ষার্থী", pass: "উত্তীর্ণ", gpa5: "জিপিএ-৫" },
+  results: [
+    { year: "[সাল]", total: "[সংখ্যা]", pass: "[সংখ্যা]", gpa5: "[সংখ্যা]" }
+  ],
+
+  gallery: [
+    { caption: "মাদ্রাসা ভবন", image: "", icon: "🕌" },
+    { caption: "শ্রেণিকক্ষ", image: "", icon: "📖" },
+    { caption: "দৈনিক সমাবেশ", image: "", icon: "🇧🇩" },
+    { caption: "ক্রীড়া প্রতিযোগিতা", image: "", icon: "🏆" },
+    { caption: "সাংস্কৃতিক অনুষ্ঠান", image: "", icon: "🎤" },
+    { caption: "পুরস্কার বিতরণী", image: "", icon: "🎖️" }
+  ],
+
+  phone: "[মোবাইল নম্বর]",
+  email: "[ইমেইল ঠিকানা]",
+  hours: "[অফিস খোলার দিন ও সময়]"
+};
+/* ===== নিচের কোড পরিবর্তনের প্রয়োজন নেই ===== */
+const $ = id => document.getElementById(id);
+const DIGITS = "০১২৩৪৫৬৭৮৯";
+const bn = v => String(v).replace(/\d/g, d => DIGITS[d]);
+const en = v => String(v).replace(/[০-৯]/g, d => DIGITS.indexOf(d));
+const esc = v => String(v).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const isEmpty = v => !String(v).trim() || String(v).trim().startsWith("[");
+const t = v => isEmpty(v) ? `<span class="ph">${esc(v)}</span>` : esc(v);
+const img = (src, alt) => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">`;
+const person = '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="13"/><path d="M8 62c0-34 48-34 48 0z"/></svg>';
+const fill = (id, list, fn) => $(id).innerHTML = list.map(fn).join("");
+
+if (SITE.logo) {
+  const logo = new Image();
+  logo.alt = "মাদ্রাসার লোগো";
+  logo.onload = () => $("logo").replaceChildren(logo);  // ছবি না পেলে নমুনা লোগোই থাকবে
+  logo.src = SITE.logo;
+}
+document.querySelectorAll("[data-sample]").forEach(el => el.hidden = !SITE.sample[el.dataset.sample]);
+
+$("welcome").innerHTML = t(SITE.welcome);
+fill("stats", SITE.stats, ([v, l]) => `<div class="stat"><strong>${t(v)}</strong>${esc(l)}</div>`);
+fill("intro", SITE.intro, p => `<p>${t(p)}</p>`);
+fill("facts", SITE.facts, ([k, v]) => `<dt>${esc(k)}</dt><dd>${t(v)}</dd>`);
+fill("aims", SITE.aims, a => `<div class="card"><div class="icon">${esc(a.icon)}</div><h3>${esc(a.title)}</h3><p>${t(a.text)}</p></div>`);
+fill("features", SITE.features, f => `<li>${t(f)}</li>`);
+
+const head = SITE.head;
+$("headPhoto").innerHTML = head.photo ? img(head.photo, "প্রধান শিক্ষক") : person;
+$("headName").innerHTML = t(head.name);
+$("headSign").innerHTML = t(head.name);
+$("headRole").textContent = head.role;
+fill("headMsg", head.message, p => `<p>${t(p)}</p>`);
+
+fill("teacherList", SITE.teachers, x =>
+  `<article class="card teacher"><div class="band"></div><div class="avatar">${x.photo ? img(x.photo, x.name) : person}</div>
+   <div class="body"><h3>${t(x.name)}</h3><p>${t(x.role)}</p><p>বিষয়: ${t(x.subject)}</p></div></article>`);
+
+fill("noticeList", SITE.notices, (n, i) =>
+  `<details class="notice"><summary><span class="num">${bn(i + 1)}</span><span>${t(n.title)}<small>📅 ${t(n.date)}</small></span><span class="plus" aria-hidden="true">+</span></summary>
+   <div class="detail">${t(n.text)}</div></details>`);
+if (!SITE.notices.length) $("noticeList").textContent = "এই মুহূর্তে কোনো নোটিশ নেই।";
+
+$("session").innerHTML = t(SITE.session);
+fill("admissionList", SITE.admission, a =>
+  `<div class="card"><h3>${esc(a.icon)} ${esc(a.title)}</h3><ul class="list">${a.items.map(i => `<li>${t(i)}</li>`).join("")}</ul></div>`);
+
+fill("resultBody", SITE.results, r => {
+  const total = Number(en(r.total)), pass = Number(en(r.pass));
+  const valid = !isEmpty(r.total) && !isEmpty(r.pass) && total > 0 && pass >= 0 && pass <= total;
+  const rate = valid ? bn((pass / total * 100).toFixed(1)) + "%" : "—";
+  const cell = (label, value) => `<td data-label="${label}"><span>${value}</span></td>`;
+  return "<tr>" + cell("সাল", t(bn(r.year))) + cell("পরীক্ষার্থী", t(bn(r.total))) + cell("উত্তীর্ণ", t(bn(r.pass))) +
+    cell("জিপিএ-৫", t(bn(r.gpa5))) + cell("পাসের হার", `<b>${rate}</b>`) + "</tr>";
+});
+if (!SITE.results.length) $("resultBody").innerHTML = '<tr><td colspan="5">ফলাফল শীঘ্রই প্রকাশ করা হবে।</td></tr>';
+
+fill("galleryList", SITE.gallery, (g, i) =>
+  `<button type="button" class="tile" data-i="${i}"><span class="frame">${g.image ? img(g.image, g.caption) : `<b>${esc(g.icon)}</b>ছবি যোগ করুন`}</span><span>${t(g.caption)}</span></button>`);
+$("galleryList").addEventListener("click", e => {
+  const tile = e.target.closest(".tile");
+  if (!tile) return;
+  const g = SITE.gallery[tile.dataset.i];
+  if (!g.image) return;
+  $("lbImg").src = g.image;
+  $("lbImg").alt = g.caption;
+  $("lbCap").textContent = g.caption;
+  $("lightbox").showModal();
+});
+$("lbClose").onclick = () => $("lightbox").close();
+
+const link = (href, v) => isEmpty(v) ? t(v) : `<a href="${esc(href)}">${esc(v)}</a>`;
+fill("contactList", [
+  ["📍", "ঠিকানা", "পলিয়ানপুর দাখিল মাদ্রাসা, জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ, বাংলাদেশ"],
+  ["📞", "মোবাইল", link("tel:" + en(SITE.phone).replace(/[^\d+]/g, ""), SITE.phone)],
+  ["✉️", "ইমেইল", link("mailto:" + SITE.email, SITE.email)],
+  ["🕘", "অফিস সময়", t(SITE.hours)]
+], ([i, label, html]) => `<li><i aria-hidden="true">${i}</i><div><b>${label}</b>${html}</div></li>`);
+
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  if (isEmpty(SITE.email)) {
+    $("formMsg").textContent = "মাদ্রাসার ইমেইল ঠিকানা এখনো যোগ করা হয়নি।";
+    return;
+  }
+  const f = new FormData(e.target);
+  const body = `নাম: ${f.get("name")}\nমোবাইল: ${f.get("mobile")}\n\n${f.get("msg")}`;
+  location.href = `mailto:${SITE.email}?subject=${encodeURIComponent("ওয়েবসাইট থেকে বার্তা")}&body=${encodeURIComponent(body)}`;
+});
+
+const menu = $("menu"), menuBtn = $("menuBtn");
+function setMenu(open) {
+  menu.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", open);
+  menuBtn.textContent = open ? "✕ বন্ধ" : "☰ মেনু";
+}
+menuBtn.onclick = () => setMenu(!menu.classList.contains("open"));
+menu.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+
+const links = [...menu.querySelectorAll("a")];
+function onScroll() {
+  let current = links[0];
+  links.forEach(a => { if (document.querySelector(a.hash).getBoundingClientRect().top <= 120) current = a; });
+  links.forEach(a => a.classList.toggle("active", a === current));
+  $("top").classList.toggle("show", scrollY > 500);
+}
+addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+$("top").onclick = () => scrollTo({ top: 0, behavior: "smooth" });
+
+$("today").textContent = new Date().toLocaleDateString("bn-BD", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+$("year").textContent = bn(new Date().getFullYear());
+</script>
+</body>
+</html>
