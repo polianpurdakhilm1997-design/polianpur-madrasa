@@ -2,295 +2,439 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>পলিয়ানপুর দাখিল মাদ্রাসা | মহেশপুর, ঝিনাইদহ</title>
-<meta name="description" content="পলিয়ানপুর দাখিল মাদ্রাসা, জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ। প্রতিষ্ঠিত ১৯৯৭।">
-<meta name="theme-color" content="#006747">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>পলিয়ানপুর দাখিল মাদ্রাসা</title>
+<meta name="description" content="পলিয়ানপুর দাখিল মাদ্রাসা, জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ – প্রতিষ্ঠিত ১৯৯৭">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+/* ===== রং বদলাতে এখানে পরিবর্তন করুন ===== */
+:root{--g:#0b6b2e;--gd:#074d20;--gl:#e8f5ec;--gold:#f5b800;--tx:#1d2b22;--bg:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Hind Siliguri','Noto Sans Bengali',sans-serif;color:var(--tx);background:#f6faf7;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1150px;margin:auto;padding:0 16px}
+section{padding:44px 0}
+h2.t{font-size:1.7rem;color:var(--gd);text-align:center;margin-bottom:6px}
+.sub{text-align:center;margin-bottom:26px;color:#5a6b60}
+h2.t:after{content:"";display:block;width:70px;height:4px;background:var(--gold);margin:6px auto 0;border-radius:4px}
+.btn{display:inline-block;background:var(--g);color:#fff;padding:8px 20px;border-radius:30px;font-weight:600;border:0;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn.gold{background:var(--gold);color:#222}
+.card{background:#fff;border-radius:14px;box-shadow:0 3px 14px rgba(0,0,0,.08);padding:20px}
+/* top bar */
+.top{background:var(--g);color:#fff;font-size:.9rem;padding:6px 0}
+.top .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+/* header */
+header{background:#fff;padding:14px 0;border-bottom:3px solid var(--gold)}
+header .wrap{display:flex;align-items:center;gap:16px;justify-content:center;text-align:center}
+.logo{width:84px;height:84px;flex:none}
+header h1{font-size:2.3rem;color:var(--gd);line-height:1.2}
+header p{font-weight:500}
+.est{display:inline-block;background:var(--g);color:#fff;padding:0 18px;border-radius:20px;font-size:.9rem;margin-top:4px}
+/* nav */
+nav{background:var(--g);position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between}
+nav ul{list-style:none;display:flex;flex-wrap:wrap}
+nav a{display:block;color:#fff;padding:12px 15px;font-weight:600}
+nav a:hover,nav a.on{background:var(--gold);color:#222}
+#burger{display:none;background:none;border:0;color:#fff;font-size:1.8rem;padding:6px 0;cursor:pointer}
+.brand{display:none;color:#fff;font-weight:700}
+    /* hero */
+.hero{min-height:420px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(7,77,32,.92) 35%,rgba(7,77,32,.35)),url('images/hero.jpg') center/cover,linear-gradient(135deg,#0b6b2e,#2d9a55)}
+.hero h2{font-size:3rem;line-height:1.2}
+.hero h3{font-size:2.1rem;color:var(--gold);margin-bottom:8px}
+.hero p{font-size:1.2rem;margin-bottom:18px}
+/* quick */
+.quick{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:-34px;position:relative;z-index:5}
+.quick a{background:#fff;border-radius:14px;text-align:center;padding:16px 8px;box-shadow:0 3px 14px rgba(0,0,0,.1);transition:.2s;border-top:4px solid var(--gold)}
+.quick a:hover{transform:translateY(-5px)}
+.quick i{font-size:2rem;font-style:normal;display:block}
+.quick b{display:block;color:var(--gd)}
+.quick small{color:#666}
+/* headmaster message */
+.msg{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:start}
+.avatar{width:200px;height:230px;border-radius:14px;background:linear-gradient(135deg,var(--g),var(--gold));display:flex;align-items:center;justify-content:center;font-size:4rem;color:#fff;background-size:cover;background-position:center}
+    /* প্রতিষ্ঠান পরিচিতি */
+.intro{display:grid;grid-template-columns:5fr 7fr;gap:24px;align-items:stretch}
+.ph{position:relative;border-radius:14px;min-height:300px;background:linear-gradient(135deg,#0b6b2e,#6cbf8a);display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;background-size:cover;background-position:center}
+.ph .bd{position:absolute;left:14px;bottom:14px;background:var(--gold);color:#222;padding:6px 18px;border-radius:30px;font-weight:700}
+.intro .card p+p{margin-top:12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.facts div{background:#fff;border-left:5px solid var(--gold);border-radius:10px;padding:10px 14px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+.facts small{display:block;color:#666}
+.facts b{color:var(--gd)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stats div{background:var(--g);color:#fff;border-radius:12px;text-align:center;padding:14px}
+.stats b{font-size:1.8rem;color:var(--gold);display:block}
+.sh{color:var(--gd);margin:30px 0 14px;font-size:1.35rem;border-left:5px solid var(--gold);padding-left:10px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.feat .card{border-top:4px solid var(--g)}
+.feat i{font-size:2rem;font-style:normal}
+.feat h3{color:var(--gd);margin:4px 0}
+.feat p{font-size:.95rem}
+.tl{border-left:4px solid var(--gold);margin-left:10px;padding-left:22px}
+.tl div{position:relative;margin-bottom:16px}
+.tl div:before{content:"";position:absolute;left:-33px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--g);border:3px solid #fff;box-shadow:0 0 0 2px var(--gold)}
+.tl b{color:var(--g)}
+.tick{list-style:none}
+.tick li{margin:6px 0}
+.tick li:before{content:"✔ ";color:var(--g);font-weight:700}
+/* teachers */
+.teachers{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.tc{text-align:center}
+.tc .av{width:96px;height:96px;border-radius:50%;margin:0 auto 10px;background:var(--gl);border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:2.3rem;overflow:hidden}
+.tc .av img{width:100%;height:100%;object-fit:cover}
+.tc b{color:var(--gd);display:block}
+.tc small{color:#555;display:block}/* notices */
+.nl{list-style:none}
+.nl li{display:flex;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid #e3ece6;flex-wrap:wrap}
+.nl li:last-child{border:0}
+.new{background:#e53935;color:#fff;font-size:.7rem;padding:1px 8px;border-radius:5px;font-weight:700}
+.nl .d{margin-left:auto;color:#666;font-size:.9rem}
+.nl a:hover{color:var(--g);text-decoration:underline}
+/* admission */
+.adm{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.adm h3{color:var(--gd);margin-bottom:8px}
+.adm ul{padding-left:20px}
+.deadline{background:var(--gold);color:#222;border-radius:12px;padding:14px;text-align:center;margin-top:20px;font-weight:700}
+/* result */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
+.tabs button{border:2px solid var(--g);background:#fff;color:var(--g);padding:6px 18px;border-radius:30px;font-family:inherit;font-weight:600;cursor:pointer;font-size:1rem}
+.tabs button.on{background:var(--g);color:#fff}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;min-width:480px}
+th{background:var(--g);color:#fff}
+th,td{padding:10px 12px;text-align:center;border-bottom:1px solid #e3ece6}
+tr:nth-child(even) td{background:#f3faf5}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.gal div{aspect-ratio:4/3;border-radius:12px;color:#fff;display:flex;align-items:flex-end;padding:10px;font-weight:600;cursor:pointer;background-size:cover;background-position:center;transition:.2s}
+.gal div:hover{transform:scale(1.03)}
+#lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:100;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;padding:20px;text-align:center;flex-direction:column;gap:14px}
+#lb.show{display:flex}
+#lb .big{width:min(90vw,700px);aspect-ratio:4/3;border-radius:12px;background-size:cover;background-position:center}
+/* contact */
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ct p{margin:8px 0}
+form input,form textarea{width:100%;padding:10px;margin-bottom:10px;border:1px solid #bcd;border-radius:8px;font-family:inherit;font-size:1rem}
+iframe{width:100%;height:230px;border:0;border-radius:12px;margin-top:10px}
+/* footer */
+footer{background:var(--gd);color:#fff;padding:26px 0 0;margin-top:20px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+footer h4{color:var(--gold);margin-bottom:6px}
+footer li{list-style:none}
+.copy{text-align:center;background:#053a17;padding:10px;margin-top:20px;font-size:.9rem}
+#up{position:fixed;right:14px;bottom:14px;background:var(--gold);border:0;width:44px;height:44px;border-radius:50%;font-size:1.3rem;cursor:pointer;display:none;z-index:40}
+/* mobile */
+@media(max-width:850px){
+ .quick{grid-template-columns:repeat(3,1fr)}
+ .intro,.ct{grid-template-columns:1fr}
+ .facts{grid-template-columns:repeat(2,1fr)}
+ .feat{grid-template-columns:repeat(2,1fr)}
+ .msg{grid-template-columns:1fr;justify-items:center;text-align:center}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ header h1{font-size:1.6rem}
+ .logo{width:62px;height:62px}
+ .hero h2{font-size:2.1rem}.hero h3{font-size:1.5rem}
+ #burger{display:block}.brand{display:block}
+ nav ul{display:none;flex-direction:column;width:100%}
+ nav ul.open{display:flex}
+ nav .wrap{flex-wrap:wrap}
 }
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    font-family:Arial, "Noto Sans Bengali", sans-serif;
-    background:#f4f7f5;
-    color:#222;
-    line-height:1.8;
-}
-
-header{
-    background:linear-gradient(135deg,#006747,#00875a);
-    color:white;
-    text-align:center;
-    padding:30px 15px;
-}
-
-header h1{
-    font-size:28px;
-    margin-bottom:10px;
-}
-
-header p{
-    font-size:16px;
-}
-
-.logo{
-    width:100px;
-    height:100px;
-    object-fit:contain;
-    margin-bottom:15px;
-}
-
-nav{
-    background:#004d38;
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    padding:10px;
-}
-
-nav a{
-    color:white;
-    text-decoration:none;
-    padding:10px 15px;
-    font-weight:bold;
-}
-
-nav a:hover{
-    background:#00875a;
-    border-radius:5px;
-}
-
-.container{
-    width:95%;
-    max-width:1100px;
-    margin:auto;
-}
-
-section{
-    background:white;
-    margin:20px 0;
-    padding:25px;
-    border-radius:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,0.08);
-}
-
-section h2{
-    color:#006747;
-    margin-bottom:15px;
-    border-bottom:2px solid #e0eae5;
-    padding-bottom:10px;
-}
-
-.hero{
-    text-align:center;
-    padding:40px 20px;
-    background:linear-gradient(135deg,#e5f5ec,#ffffff);
-}
-
-.hero h2{
-    font-size:26px;
-    border:none;
-}
-
-.hero p{
-    font-size:17px;
-    margin:10px 0;
-}
-
-.btn{
-    display:inline-block;
-    background:#006747;
-    color:white;
-    padding:12px 22px;
-    border-radius:6px;
-    text-decoration:none;
-    margin-top:15px;
-}
-
-.btn:hover{
-    background:#004d38;
-}
-
+@media(max-width:480px){.quick,.feat,.facts{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}header .wrap{flex-direction:column;gap:6px}}
 </style>
 </head>
+    <body>
 
-<body>
+<div class="top"><div class="wrap">
+ <span>শিক্ষা, নৈতিকতা ও আদর্শের সমন্বয়ে আলোকিত ভবিষ্যৎ গড়ার প্রত্যয়</span>
+ <span id="date"></span>
+</div></div>
 
-<header>
-    <h1>পলিয়ানপুর দাখিল মাদ্রাসা</h1>
-    <p>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ</p>
-    <p>স্থাপিত: ১৯৯৭</p>
-</header>
+<header><div class="wrap">
+ <!-- লোগো বদলাতে: নিচের পুরো <svg>...</svg> মুছে <img src="images/logo.png" class="logo" alt="লোগো"> দিন -->
+ <svg class="logo" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#fff" stroke="#0b6b2e" stroke-width="5"/><circle cx="50" cy="50" r="38" fill="none" stroke="#f5b800" stroke-width="2"/><path d="M30 62h40v6H30zM50 28c-8 6-12 12-12 20h24c0-8-4-14-12-20z" fill="#0b6b2e"/><path d="M34 58V46h32v12z" fill="#f5b800"/><text x="50" y="82" font-size="9" text-anchor="middle" fill="#0b6b2e" font-weight="700">১৯৯৭</text></svg>
+ <div>
+  <h1>পলিয়ানপুর দাখিল মাদ্রাসা</h1>
+  <p>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ</p>
+  <span class="est">স্থাপিত : ১৯৯৭</span>
+ </div>
+</div></header>
 
-<nav>
-    <a href="#home">হোম</a>
-    <a href="#about">পরিচিতি</a>
-    <a href="#notice">নোটিশ</a>
-    <a href="#teachers">শিক্ষকমণ্ডলী</a>
-    <a href="#students">শিক্ষার্থী</a>
-    <a href="#contact">যোগাযোগ</a>
-</nav>
+<nav><div class="wrap">
+ <span class="brand">পলিয়ানপুর দাখিল মাদ্রাসা</span>
+ <button id="burger" aria-label="মেনু">☰</button>
+ <ul id="menu">
+  <li><a href="#home" class="on">🏠 হোম</a></li>
+  <li><a href="#about">আমাদের সম্পর্কে</a></li>
+  <li><a href="#teachers">শিক্ষক-কর্মচারী</a></li>
+  <li><a href="#admission">ভর্তি</a></li>
+  <li><a href="#notice">নোটিশ</a></li>
+  <li><a href="#result">ফলাফল</a></li>
+  <li><a href="#gallery">গ্যালারি</a></li>
+  <li><a href="#contact">যোগাযোগ</a></li>
+ </ul>
+</div></nav>
 
-<div class="container">
+<div class="hero" id="home"><div class="wrap">
+ <h2>স্বাগতম</h2>
+ <h3>পলিয়ানপুর দাখিল মাদ্রাসায়</h3>
+ <p>শিক্ষা • নৈতিকতা • আদর্শ</p>
+ <a href="#admission" class="btn gold">ভর্তির তথ্য</a>
+ <a href="#about" class="btn" style="margin-left:6px">আরও জানুন</a>
+</div></div>
 
-<section class="hero" id="home">
-    <h2>স্বাগতম</h2>
-    <p>পলিয়ানপুর দাখিল মাদ্রাসার অফিসিয়াল ওয়েবসাইটে আপনাকে স্বাগতম।</p>
-    <p>জ্ঞান, নৈতিকতা ও আদর্শ শিক্ষার সমন্বয়ে আলোকিত মানুষ গড়াই আমাদের লক্ষ্য।</p>
-</section><section id="about">
-    <h2>মাদ্রাসার পরিচিতি</h2>
-    <p>
-        পলিয়ানপুর দাখিল মাদ্রাসা একটি শিক্ষাপ্রতিষ্ঠান,
-        যেখানে শিক্ষার্থীদের ধর্মীয় ও সাধারণ শিক্ষার পাশাপাশি
-        নৈতিকতা, শৃঙ্খলা ও মানবিক মূল্যবোধে শিক্ষিত করার
-        প্রচেষ্টা অব্যাহত রয়েছে।
-    </p>
-    <p>
-        ১৯৯৭ সালে প্রতিষ্ঠিত এই প্রতিষ্ঠানটি শিক্ষার্থীদের
-        সুশিক্ষিত, আদর্শবান ও যোগ্য নাগরিক হিসেবে গড়ে
-        তোলার লক্ষ্যে কাজ করে যাচ্ছে।
-    </p>
-    <p>
-        ঠিকানা: জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ।
-    </p>
-</section>
-
-<section id="mission">
-    <h2>আমাদের লক্ষ্য ও উদ্দেশ্য</h2>
-    <ul>
-        <li>ইসলামী মূল্যবোধ ও নৈতিক শিক্ষার প্রসার।</li>
-        <li>মানসম্মত শিক্ষা প্রদানের মাধ্যমে শিক্ষার্থীদের যোগ্য করে গড়ে তোলা।</li>
-        <li>শিক্ষার্থীদের শৃঙ্খলা, সততা ও মানবিক গুণাবলিতে সমৃদ্ধ করা।</li>
-        <li>আধুনিক ও যুগোপযোগী শিক্ষার পরিবেশ তৈরি করা।</li>
-        <li>দেশ ও সমাজের কল্যাণে আদর্শ নাগরিক তৈরি করা।</li>
-    </ul>
-</section>
-
-<section id="notice">
-    <h2>নোটিশ বোর্ড</h2>
-    <p>
-        মাদ্রাসার সকল গুরুত্বপূর্ণ বিজ্ঞপ্তি, পরীক্ষার সময়সূচি,
-        ভর্তি সংক্রান্ত তথ্য এবং অন্যান্য ঘোষণা এখানে প্রকাশ করা হবে।
-    </p>
-    <p>
-        শিক্ষার্থী ও অভিভাবকদের নিয়মিত নোটিশ বোর্ড দেখার অনুরোধ করা হলো।
-    </p>
-</section>
-  <section id="teachers">
-    <h2>আমাদের শিক্ষকমণ্ডলী</h2>
-    <p>
-        পলিয়ানপুর দাখিল মাদ্রাসার অভিজ্ঞ ও দক্ষ শিক্ষকমণ্ডলী
-        শিক্ষার্থীদের পাঠদান, নৈতিক শিক্ষা ও শিক্ষার মান উন্নয়নে
-        আন্তরিকভাবে কাজ করে যাচ্ছেন।
-    </p>
-
-    <p>
-        শিক্ষকমণ্ডলীর নাম, পদবি ও ছবি এখানে পর্যায়ক্রমে
-        সংযুক্ত করা হবে।
-    </p>
-</section>
-
-<section id="students">
-    <h2>শিক্ষার্থী কর্নার</h2>
-    <p>
-        শিক্ষার্থীদের শিক্ষা, পরীক্ষা, ফলাফল, বিভিন্ন কার্যক্রম
-        ও গুরুত্বপূর্ণ তথ্য প্রকাশের জন্য এই বিভাগটি তৈরি করা হয়েছে।
-    </p>
-
-    <ul>
-        <li>পরীক্ষার ফলাফল</li>
-        <li>পরীক্ষার সময়সূচি</li>
-        <li>শিক্ষার্থীদের উপস্থিতি</li>
-        <li>শিক্ষার্থীদের বিভিন্ন কার্যক্রম</li>
-        <li>শিক্ষামূলক তথ্য ও নির্দেশনা</li>
-    </ul>
-</section>
-
-<section id="admission">
-    <h2>ভর্তি সংক্রান্ত তথ্য</h2>
-    <p>
-        পলিয়ানপুর দাখিল মাদ্রাসায় ভর্তি সংক্রান্ত তথ্য,
-        ভর্তি বিজ্ঞপ্তি, ভর্তি প্রক্রিয়া ও প্রয়োজনীয় নির্দেশনা
-        এই বিভাগে প্রকাশ করা হবে।
-    </p>
-
-    <p>
-        ভর্তি সংক্রান্ত বিস্তারিত তথ্য জানতে মাদ্রাসার
-        কর্তৃপক্ষের সঙ্গে যোগাযোগ করুন।
-    </p>
-</section>
-  <section id="contact">
-    <h2>যোগাযোগ</h2>
-
-    <p><strong>প্রতিষ্ঠানের নাম:</strong> পলিয়ানপুর দাখিল মাদ্রাসা</p>
-    <p><strong>ঠিকানা:</strong> জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ</p>
-    <p><strong>প্রতিষ্ঠিত:</strong> ১৯৯৭</p>
-
-    <p>
-        প্রতিষ্ঠানের বিভিন্ন তথ্য, বিজ্ঞপ্তি ও কার্যক্রম জানতে
-        আমাদের সামাজিক যোগাযোগ মাধ্যম অনুসরণ করুন।
-    </p>
-
-    <a class="btn"
-       href="https://www.facebook.com/"
-       target="_blank">
-       Facebook
-    </a>
-</section>
-
-<footer style="background:#004d38;color:white;text-align:center;padding:25px 15px;margin-top:30px;">
-    <p>পলিয়ানপুর দাখিল মাদ্রাসা</p>
-    <p>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ</p>
-    <p>স্থাপিত: ১৯৯৭</p>
-    <p>© 2026 সর্বস্বত্ব সংরক্ষিত</p>
-</footer><style>
-@media(max-width:600px){
-
-    header h1{
-        font-size:22px;
-    }
-
-    header p{
-        font-size:14px;
-    }
-
-    nav a{
-        padding:8px 10px;
-        font-size:14px;
-    }
-
-    section{
-        padding:18px;
-    }
-
-    .hero h2{
-        font-size:22px;
-    }
-
-    section h2{
-        font-size:20px;
-    }
-
-    body{
-        font-size:15px;
-    }
-
-    .btn{
-        padding:10px 18px;
-    }
-}
-</style>
-
+<div class="wrap quick">
+ <a href="#about"><i>🕌</i><b>মাদ্রাসা পরিচিতি</b><small>ইতিহাস, লক্ষ্য ও উদ্দেশ্য</small></a>
+ <a href="#teachers"><i>👨‍🏫</i><b>শিক্ষক ও কর্মচারী</b><small>আমাদের সম্মানিত শিক্ষকবৃন্দ</small></a>
+ <a href="#admission"><i>🎓</i><b>শিক্ষার্থী ও ভর্তি</b><small>ভর্তি সংক্রান্ত তথ্য</small></a>
+ <a href="#result"><i>🏆</i><b>ফলাফল ও অর্জন</b><small>পরীক্ষার ফলাফল</small></a>
+ <a href="#gallery"><i>🖼️</i><b>ফটো গ্যালারি</b><small>অনুষ্ঠানের ছবি</small></a>
+ <a href="#contact"><i>📞</i><b>যোগাযোগ</b><small>ঠিকানা ও যোগাযোগ</small></a>
 </div>
+        <section id="about"><div class="wrap">
+ <h2 class="t">প্রতিষ্ঠান পরিচিতি</h2><p class="sub">জ্ঞান, নৈতিকতা ও আদর্শের এক আলোকিত প্রাঙ্গণ</p>
 
+ <div class="intro">
+  <!-- ছবি দিতে: id="aboutImg" ডিভে style="background-image:url(images/campus.jpg)" যোগ করুন -->
+  <div class="ph" id="aboutImg">📷 মাদ্রাসার ছবি (images/campus.jpg)<span class="bd">স্থাপিত ১৯৯৭</span></div>
+  <div class="card">
+   <p>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহের এই জনপদে ১৯৯৭ সালে প্রতিষ্ঠিত <b>পলিয়ানপুর দাখিল মাদ্রাসা</b> একটি ঐতিহ্যবাহী ও সুপরিচিত শিক্ষাপ্রতিষ্ঠান। প্রতিষ্ঠার পর থেকে এই মাদ্রাসা এলাকার শিশু-কিশোরদের কাছে ধর্মীয় ও আধুনিক শিক্ষার আলো পৌঁছে দিচ্ছে।</p>
+   <p>আমাদের বিশ্বাস, প্রকৃত শিক্ষা শুধু পরীক্ষার ফলাফল নয়; এটি চরিত্র গঠন, মানবিক মূল্যবোধ ও দায়িত্ববোধের চর্চাও। তাই কুরআন-সুন্নাহর আলোকে নৈতিক শিক্ষার পাশাপাশি বাংলা, ইংরেজি, গণিত, বিজ্ঞান ও কৃষি শিক্ষার প্রতি সমান গুরুত্ব দেওয়া হয়।</p>
+   <p>অভিজ্ঞ ও নিবেদিতপ্রাণ শিক্ষকমণ্ডলীর তত্ত্বাবধানে শিক্ষার্থীরা সুশৃঙ্খল পরিবেশে পড়াশোনা করে নিজেদের সুশিক্ষিত, সৎ ও দেশপ্রেমিক নাগরিক হিসেবে গড়ে তুলছে।</p>
+  </div>
+ </div>
+
+ <div class="facts">
+  <div><small>প্রতিষ্ঠানের নাম</small><b>পলিয়ানপুর দাখিল মাদ্রাসা</b></div>
+  <div><small>EIIN</small><b>১১৬৭৩৭</b></div>
+  <div><small>প্রতিষ্ঠিত</small><b>১৯৯৭ সাল</b></div>
+  <div><small>ঠিকানা</small><b>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ</b></div>
+  <div><small>স্তর</small><b>দাখিল (ষষ্ঠ – দশম শ্রেণি)</b></div>
+  <div><small>শিক্ষার ধরন</small><b>ধর্মীয় ও সাধারণ শিক্ষার সমন্বয়</b></div>
+ </div>
+
+ <div class="stats">
+  <div><b>১৯৯৭</b>প্রতিষ্ঠার বছর</div>
+  <div><b>৩৫০</b>জন শিক্ষার্থী</div>
+  <div><b>১১</b>জন শিক্ষক</div>
+  <div><b>২৯+</b>বছরের পথচলা</div>
+ </div>
+
+ <h3 class="sh">📜 আমাদের ইতিহাস</h3>
+ <div class="card">
+  <div class="tl">
+   <div><b>১৯৯৭ – যাত্রা শুরু</b><br>এলাকার মানুষের উদ্যোগ ও সহযোগিতায় পলিয়ানপুর দাখিল মাদ্রাসার প্রতিষ্ঠা, ধর্মীয় ও সাধারণ শিক্ষার সমন্বিত পথচলা শুরু।</div>
+   <div><b>ধাপে ধাপে অগ্রগতি</b><br>শিক্ষার্থী সংখ্যা, শ্রেণিকক্ষ ও শিক্ষা কার্যক্রমের ক্রমান্বয়িক বিস্তার এবং এলাকায় আস্থাভাজন প্রতিষ্ঠান হিসেবে পরিচিতি লাভ।</div>
+   <div><b>বর্তমান – ৩৫০ জন শিক্ষার্থী</b><br>অভিজ্ঞ শিক্ষক, সুশৃঙ্খল পরিবেশ ও আধুনিক শিক্ষার সমন্বয়ে এগিয়ে চলছে আমাদের প্রিয় প্রতিষ্ঠান।</div>
+  </div>
+ </div>
+
+ <h3 class="sh">📚 শিক্ষা কার্যক্রম</h3>
+ <div class="feat">
+  <div class="card"><i>📖</i><h3>ধর্মীয় শিক্ষা</h3><p>কুরআন মাজিদ, আরবি, আকাইদ, ফিকহ ও হাদিস শিক্ষা।</p></div>
+  <div class="card"><i>🧮</i><h3>সাধারণ শিক্ষা</h3><p>বাংলা, ইংরেজি, গণিত, বিজ্ঞান ও সমাজ বিষয়ে সমন্বিত পাঠদান।</p></div>
+  <div class="card"><i>🌱</i><h3>কৃষি ও ব্যবহারিক শিক্ষা</h3><p>কৃষি শিক্ষা ও ব্যবহারিক জ্ঞানের মাধ্যমে বাস্তব জীবনের প্রস্তুতি।</p></div>
+  <div class="card"><i>💻</i><h3>তথ্যপ্রযুক্তি ও খেলাধুলা</h3><p>কম্পিউটার পরিচিতি এবং শারীরিক শিক্ষা ও ক্রীড়া কার্যক্রম।</p></div>
+ </div>
+
+ <div class="two2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px">
+  <div class="card">
+   <h3 class="sh" style="margin-top:0">🎯 লক্ষ্য ও উদ্দেশ্য</h3>
+   <ul class="tick">
+    <li>ধর্মীয় ও আধুনিক শিক্ষার সমন্বয়ে দক্ষ নাগরিক গড়ে তোলা</li>
+    <li>প্রতিটি শিক্ষার্থীর মেধা ও সৃজনশীলতার বিকাশ ঘটানো</li>
+    <li>সৎ, নীতিবান ও দেশপ্রেমিক মানুষ তৈরি করা</li>
+    <li>উচ্চশিক্ষার জন্য শক্ত ভিত্তি গড়ে দেওয়া</li>
+   </ul>
+  </div>
+  <div class="card">
+   <h3 class="sh" style="margin-top:0">🤲 নৈতিক শিক্ষা</h3>
+   <ul class="tick">
+    <li>নিয়মিত নামাজ, দোয়া ও কুরআন তিলাওয়াতের অভ্যাস গঠন</li>
+    <li>সত্যবাদিতা, আমানতদারি ও পরোপকারের শিক্ষা</li>
+    <li>বড়দের সম্মান ও ছোটদের স্নেহ করার চর্চা</li>
+    <li>শৃঙ্খলা, সময়ানুবর্তিতা ও পরিচ্ছন্নতার অনুশীলন</li>
+   </ul>
+  </div>
+  <div class="card">
+   <h3 class="sh" style="margin-top:0">🌳 শিক্ষার পরিবেশ</h3>
+   <ul class="tick">
+    <li>শান্ত, সবুজ ও নিরাপদ শিক্ষা-পরিবেশ</li>
+    <li>শিক্ষক-শিক্ষার্থীর আন্তরিক ও সহযোগিতাপূর্ণ সম্পর্ক</li>
+    <li>অভিভাবকদের সঙ্গে নিয়মিত যোগাযোগ ও মতবিনিময়</li>
+    <li>সহশিক্ষা কার্যক্রম, মিলাদ ও জাতীয় দিবস উদযাপন</li>
+   </ul>
+  </div>
+ </div>
+</div></section><section style="background:#fff"><div class="wrap">
+ <h2 class="t">সুপারের বাণী</h2><p class="sub">প্রতিষ্ঠানপ্রধানের শুভেচ্ছা বক্তব্য</p>
+ <div class="msg">
+  <!-- ছবি দিতে: style="background-image:url(images/super.jpg)" যোগ করুন -->
+  <div class="avatar" id="hmImg">👤</div>
+  <div>
+   <p>আসসালামু আলাইকুম। পলিয়ানপুর দাখিল মাদ্রাসার ওয়েবসাইটে আপনাদের স্বাগতম। আমাদের প্রতিষ্ঠান কুরআন-সুন্নাহর আলোকে আধুনিক শিক্ষার সমন্বয়ে শিক্ষার্থীদের চরিত্র গঠন ও জ্ঞানার্জনে নিবেদিত।</p><br>
+   <p>আমরা বিশ্বাস করি, শিক্ষা শুধু পাঠ্যবই নয়—এটি নৈতিকতা, শৃঙ্খলা ও মানবিকতার চর্চাও। অভিভাবক ও শুভানুধ্যায়ীদের সহযোগিতায় আমরা একটি আলোকিত প্রজন্ম গড়ে তুলতে চাই।</p><br>
+   <b style="color:var(--gd)">— মোঃ সামসুল আলম</b><br>সুপার (ভারপ্রাপ্ত), পলিয়ানপুর দাখিল মাদ্রাসা
+  </div>
+ </div>
+</div></section>
+
+<section id="teachers"><div class="wrap">
+ <h2 class="t">শিক্ষক-কর্মচারী</h2><p class="sub">আমাদের সম্মানিত শিক্ষকমণ্ডলী ও কর্মচারীবৃন্দ</p>
+ <h3 class="sh">👨‍🏫 শিক্ষকবৃন্দ</h3>
+ <div class="teachers" id="tgrid"></div>
+ <h3 class="sh">🧑‍💼 কর্মচারীবৃন্দ</h3>
+ <div class="teachers" id="sgrid"></div>
+</div></section>
+
+<section id="notice" style="background:#fff"><div class="wrap">
+ <h2 class="t">সর্বশেষ নোটিশ</h2><p class="sub">গুরুত্বপূর্ণ বিজ্ঞপ্তি ও ঘোষণা</p>
+ <div class="card"><ul class="nl" id="nlist"></ul></div>
+</div></section>
+        
+        <section id="admission"><div class="wrap">
+ <h2 class="t">ভর্তি তথ্য</h2><p class="sub">শিক্ষাবর্ষ ২০২৬-২৭</p>
+ <div class="adm">
+  <div class="card"><h3>📋 ভর্তির যোগ্যতা</h3><ul><li>ষষ্ঠ শ্রেণিতে ভর্তির জন্য ৫ম শ্রেণি/ইবতেদায়ি পাস</li><li>পূর্ববর্তী শ্রেণির প্রত্যয়নপত্র</li><li>বয়সসীমা প্রযোজ্য নিয়ম অনুযায়ী</li></ul></div>
+  <div class="card"><h3>📎 প্রয়োজনীয় কাগজপত্র</h3><ul><li>জন্ম নিবন্ধন সনদ</li><li>পূর্ববর্তী মার্কশিট/ছাড়পত্র</li><li>২ কপি পাসপোর্ট সাইজ ছবি</li><li>অভিভাবকের এনআইডি কপি</li></ul></div>
+  <div class="card"><h3>💰 ভর্তি ফি ও পদ্ধতি</h3><ul><li>ভর্তি ফরম অফিস থেকে সংগ্রহ করুন</li><li>ফরম পূরণ করে কাগজপত্রসহ জমা দিন</li><li>ফি সম্পর্কে অফিসে যোগাযোগ করুন</li></ul></div>
+ </div>
+ <div class="deadline">📅 ভর্তির শেষ তারিখ: ৩১ ডিসেম্বর ২০২৬ &nbsp;|&nbsp; অফিস সময়: সকাল ৯টা – দুপুর ২টা</div>
+</div></section>
+
+<section id="result" style="background:#fff"><div class="wrap">
+ <h2 class="t">পরীক্ষার ফলাফল</h2><p class="sub">শ্রেণিভিত্তিক ফলাফল (নমুনা তথ্য)</p>
+ <div class="tabs" id="rtabs"></div>
+ <div class="tw"><table><thead><tr><th>ক্রম</th><th>নাম</th><th>রোল</th><th>জিপিএ</th><th>ফলাফল</th></tr></thead><tbody id="rbody"></tbody></table></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+ <h2 class="t">ফটো গ্যালারি</h2><p class="sub">অনুষ্ঠান ও কার্যক্রমের ছবি</p>
+ <div class="gal" id="ggrid"></div>
+</div></section>
+<div id="lb"><div class="big" id="lbimg"></div><span id="lbcap"></span><small>বন্ধ করতে ট্যাপ করুন</small></div>
+
+<section id="contact" style="background:#fff"><div class="wrap">
+ <h2 class="t">যোগাযোগ</h2><p class="sub">আমাদের সাথে যোগাযোগ করুন</p>
+ <div class="ct">
+  <div>
+   <p>📍 <b>ঠিকানা:</b> জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ, বাংলাদেশ</p>
+   <p>📞 <b>মোবাইল:</b> <a href="tel:01712345678">০১৭১২-৩৪৫৬৭৮</a></p>
+   <p>✉️ <b>ই-মেইল:</b> <a href="mailto:poliyanpormadrasa@gmail.com">poliyanpormadrasa@gmail.com</a></p>
+   <p>🕘 <b>অফিস সময়:</b> শনিবার–বৃহস্পতিবার, সকাল ৯টা–বিকাল ৪টা</p>
+   <iframe loading="lazy" src="https://www.google.com/maps?q=Maheshpur,Jhenaidah&output=embed" title="মানচিত্র"></iframe>
+  </div>
+  <form id="cf" class="card">
+   <h3 style="color:var(--gd);margin-bottom:10px">বার্তা পাঠান</h3>
+   <input name="n" placeholder="আপনার নাম" required>
+   <input name="p" placeholder="মোবাইল নম্বর" required>
+   <textarea name="m" rows="5" placeholder="আপনার বার্তা" required></textarea>
+   <button class="btn" type="submit">ইমেইলে পাঠান</button>
+  </form>
+ </div>
+</div></section>
+
+<footer>
+ <div class="wrap">
+  <div><h4>পলিয়ানপুর দাখিল মাদ্রাসা</h4>শিক্ষা, নৈতিকতা ও আদর্শের সমন্বয়ে আলোকিত ভবিষ্যৎ গড়ার প্রত্যয়।<br>EIIN: ১১৬৭৩৭</div>
+  <div><h4>দ্রুত লিংক</h4><ul><li><a href="#about">আমাদের সম্পর্কে</a></li><li><a href="#admission">ভর্তি</a></li><li><a href="#notice">নোটিশ</a></li><li><a href="#result">ফলাফল</a></li></ul></div>
+  <div><h4>যোগাযোগ</h4>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ<br>০১৭১২-৩৪৫৬৭৮<br>poliyanpormadrasa@gmail.com<br><br>
+   <a href="#" target="_blank">ফেসবুক</a> • <a href="#" target="_blank">ইউটিউব</a></div>
+ </div>
+ <div class="copy">© ২০২৬ পলিয়ানপুর দাখিল মাদ্রাসা। সকল স্বত্ব সংরক্ষিত।</div>
+</footer>
+<button id="up" aria-label="উপরে যান">↑</button>
+        <script>
+/* ===== এখানে তথ্য সম্পাদনা করুন ===== */
+const teachers=[
+ {n:"মোঃ সামসুল আলম",r:"সুপার (ভারপ্রাপ্ত)"},
+ {n:"মোঃ হাবিবুর রহমান",r:"সিনিয়র শিক্ষক (বিপিএড)"},
+ {n:"মোঃ জিয়া হায়দার",r:"সিনিয়র শিক্ষক"},
+ {n:"খুশি খাতুন",r:"সহকারী শিক্ষক (বাংলা)"},
+ {n:"শাহানত আলী",r:"সহকারী শিক্ষক (গণিত)"},
+ {n:"ববিতা আক্তার",r:"সহকারী শিক্ষক (ইংরেজি)"},
+ {n:"মোঃ তানজীর আহমেদ",r:"সহকারী শিক্ষক (কৃষি)"},
+ {n:"মোছাঃ তাছলিমা বেগম",r:"জুনিয়র মৌলভি"},
+ {n:"মোঃ মনিরুজ্জামান মনির",r:"জুনিয়র শিক্ষক"},
+ {n:"আব্দুর রহমান",r:"খণ্ডকালীন শিক্ষক (মৌলভি)"},
+ {n:"ওসমান মিয়া",r:"খণ্ডকালীন শিক্ষক (মৌলভি)"}
+]; // ছবি দিতে লাইনে img:"images/t1.jpg" যোগ করুন
+
+const staff=[
+ {n:"শহিদুল ইসলাম",r:"কম্পিউটার অপারেটর"},
+ {n:"মোঃ জাহাঙ্গীর আলম",r:"ক্লিনার"}
+];
+
+const notices=[
+ {t:"দাখিল পরীক্ষার ফর্ম পূরণের বিজ্ঞপ্তি",d:"২৮-১১-২০২৬",l:"#"},
+ {t:"শিক্ষাবর্ষ ২০২৬-২৭ এ ভর্তি বিজ্ঞপ্তি",d:"২০-১১-২০২৬",l:"#"},
+ {t:"বার্ষিক পরীক্ষার সময়সূচি প্রকাশ",d:"১৫-১১-২০২৬",l:"#"},
+ {t:"মাদ্রাসায় ছুটি সংক্রান্ত বিজ্ঞপ্তি",d:"০১-১১-২০২৬",l:"#"}
+];
+
+const results={
+ "৬ষ্ঠ শ্রেণি":[["রাকিব হাসান","১০১","৪.৮০","উত্তীর্ণ"],["সুমাইয়া খাতুন","১০২","৫.০০","উত্তীর্ণ"],["আব্দুল্লাহ","১০৩","৪.২৫","উত্তীর্ণ"]],
+ "৭ম শ্রেণি":[["তানভীর আহমেদ","২০১","৪.৫০","উত্তীর্ণ"],["মারিয়া ইসলাম","২০২","৪.৯০","উত্তীর্ণ"]],
+ "৮ম শ্রেণি":[["ইমরান হোসেন","৩০১","৪.৩০","উত্তীর্ণ"],["নুসরাত জাহান","৩০২","৫.০০","উত্তীর্ণ"]],
+ "৯ম শ্রেণি":[["ফারহান","৪০১","৪.১০","উত্তীর্ণ"],["আয়েশা সিদ্দিকা","৪০২","৪.৭৫","উত্তীর্ণ"]],
+ "১০ম শ্রেণি (দাখিল)":[["সাকিব","৫০১","৪.৬০","উত্তীর্ণ"],["রুমানা আক্তার","৫০২","৫.০০","উত্তীর্ণ"]]
+};
+
+const gallery=[ // ছবি দিতে img:"images/g1.jpg" যোগ করুন
+ {c:"বার্ষিক ক্রীড়া প্রতিযোগিতা",bg:"#0b6b2e"},{c:"মিলাদ ও দোয়া মাহফিল",bg:"#1b8a46"},
+ {c:"পুরস্কার বিতরণী",bg:"#c99700"},{c:"জাতীয় দিবস উদযাপন",bg:"#2d9a55"},
+ {c:"শ্রেণিকক্ষ কার্যক্রম",bg:"#074d20"},{c:"বিজ্ঞান মেলা",bg:"#8a6d00"}
+];/* ===== স্ক্রিপ্ট (সাধারণত বদলানোর দরকার নেই) ===== */
+const $=s=>document.querySelector(s);
+$("#date").textContent="📅 "+new Date().toLocaleDateString("bn-BD",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+
+const person=t=>`<div class="card tc"><div class="av">${t.img?`<img src="${t.img}" alt="${t.n}">`:"👤"}</div><b>${t.n}</b><small>${t.r}</small></div>`;
+$("#tgrid").innerHTML=teachers.map(person).join("");
+$("#sgrid").innerHTML=staff.map(person).join("");
+
+$("#nlist").innerHTML=notices.map(n=>`<li><span class="new">NEW</span><a href="${n.l}">${n.t}</a><span class="d">${n.d}</span></li>`).join("");
+
+const tabs=$("#rtabs");let first=true;
+Object.keys(results).forEach(k=>{
+ const b=document.createElement("button");b.textContent=k;
+ b.onclick=()=>show(k,b);tabs.appendChild(b);
+ if(first){show(k,b);first=false}
+});
+function show(k,b){
+ tabs.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+ const bn=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+ $("#rbody").innerHTML=results[k].map((r,i)=>`<tr><td>${bn(i+1)}</td><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join("");
+}
+
+$("#ggrid").innerHTML=gallery.map((g,i)=>`<div data-i="${i}" style="background-color:${g.bg};${g.img?`background-image:url(${g.img})`:""}">${g.c}</div>`).join("");
+$("#ggrid").onclick=e=>{
+ const d=e.target.closest("[data-i]");if(!d)return;const g=gallery[d.dataset.i];
+ const im=$("#lbimg");im.style.backgroundColor=g.bg;im.style.backgroundImage=g.img?`url(${g.img})`:"none";
+ $("#lbcap").textContent=g.c;$("#lb").classList.add("show");
+};
+$("#lb").onclick=()=>$("#lb").classList.remove("show");
+
+$("#burger").onclick=()=>$("#menu").classList.toggle("open");
+$("#menu").onclick=e=>{if(e.target.tagName==="A")$("#menu").classList.remove("open")};
+
+const links=[...document.querySelectorAll("#menu a")];
+addEventListener("scroll",()=>{
+ $("#up").style.display=scrollY>400?"block":"none";
+ let cur=links[0];
+ links.forEach(a=>{const s=document.querySelector(a.getAttribute("href"));if(s&&s.getBoundingClientRect().top<120)cur=a});
+ links.forEach(a=>a.classList.toggle("on",a===cur));
+});
+$("#up").onclick=()=>scrollTo({top:0,behavior:"smooth"});
+
+$("#cf").onsubmit=e=>{
+ e.preventDefault();const f=e.target;
+ const body=`নাম: ${f.n.value}\nমোবাইল: ${f.p.value}\n\n${f.m.value}`;
+ location.href=`mailto:poliyanpormadrasa@gmail.com?subject=${encodeURIComponent("ওয়েবসাইট থেকে বার্তা")}&body=${encodeURIComponent(body)}`;
+};
+</script>
 </body>
 </html>
-  
+            
+    
+    
