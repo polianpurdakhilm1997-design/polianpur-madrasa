@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://polianpurdakhilm1997-design.github.io/polianpur-madrasa/sitemap.xml
