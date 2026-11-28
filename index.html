@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>পলিয়ানপুর দাখিল মাদ্রাসা | মহেশপুর, ঝিনাইদহ</title>
-<meta name="description" content="পলিয়ানপুর দাখিল মাদ্রাসা, জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ। প্রতিষ্ঠিত ১৯৯৭।">
+<meta name="description" content="পলিয়ানপুর দাখিল মাদ্রাসা, জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ। প্রতিষ্ঠিত ১৯৯৭। EIIN: ১১৬৭৩৭।">
 <meta name="theme-color" content="#063d27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -83,6 +83,7 @@ section{padding:68px 0}
 
 /* পরিচিতি */
 .intro p{margin-bottom:12px}
+.intro p:last-child{margin-bottom:0}
 .facts{display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--line)}
 .facts dt,.facts dd{padding:9px 0;border-bottom:1px solid var(--line)}
 .facts dt{font-weight:600;color:var(--green);padding-right:16px}
@@ -94,6 +95,8 @@ section{padding:68px 0}
 .features li::before,.list li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
 .list{list-style:none}
 .list li{padding-block:3px}
+.about-note{margin-top:12px;padding:12px 16px;background:var(--cream);border-left:4px solid var(--gold);border-radius:10px;color:var(--muted);font-size:.94rem}
+
 /* বাণী */
 .message{display:grid;grid-template-columns:260px 1fr;padding:0;overflow:hidden}
 .person{background:linear-gradient(160deg,var(--green),var(--green-dark));color:#fff;text-align:center;padding:30px 18px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px}
@@ -274,7 +277,7 @@ footer a:hover{color:var(--gold-light)}
       <div class="card"><h3>এক নজরে</h3><dl class="facts" id="facts"></dl></div>
     </div>
     <div class="grid aims" id="aims"></div>
-    <div class="card aims"><h3>আমাদের বৈশিষ্ট্য</h3><span class="sample" data-sample="features">নমুনা লেখা, যাচাই করে বদলান</span><ul class="features" id="features"></ul></div>
+    <div class="card aims"><h3>আমাদের বৈশিষ্ট্য</h3><ul class="features" id="features"></ul></div>
   </div>
 </section>
 
@@ -352,226 +355,4 @@ footer a:hover{color:var(--gold-light)}
 
 <footer>
   <div class="container">
-    <div class="grid">
-      <div><h3>পলিয়ানপুর দাখিল মাদ্রাসা</h3><p>জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ<br>প্রতিষ্ঠিত: ১৯৯৭</p></div>
-      <div><h3>দ্রুত লিংক</h3><ul><li><a href="#about">পরিচিতি</a></li><li><a href="#notice">নোটিশ</a></li><li><a href="#admission">ভর্তি</a></li><li><a href="#result">ফলাফল</a></li></ul></div>
-      <div><h3>গুরুত্বপূর্ণ ওয়েবসাইট</h3><ul>
-        <li><a href="http://www.bmeb.gov.bd" target="_blank" rel="noopener">মাদ্রাসা শিক্ষা বোর্ড</a></li>
-        <li><a href="http://www.dme.gov.bd" target="_blank" rel="noopener">মাদ্রাসা শিক্ষা অধিদপ্তর</a></li>
-        <li><a href="http://www.moedu.gov.bd" target="_blank" rel="noopener">শিক্ষা মন্ত্রণালয়</a></li></ul></div>
-    </div>
-    <div class="copy">© <span id="year"></span> পলিয়ানপুর দাখিল মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত।</div>
-  </div>
-</footer>
-<button type="button" id="top" aria-label="উপরে যান">↑</button>
-<script>
-/* =========================================================
-   ✏️ সম্পাদনা: শুধু নিচের SITE অংশ বদলান।
-   - [ ] বন্ধনীর লেখা হলো খালি ঘর। বন্ধনীসহ মুছে আসল তথ্য লিখুন।
-   - উদ্ধৃতি চিহ্ন " " এবং কমা , মুছবেন না।
-   - ছবির জন্য ফাইল আপলোড করে নাম লিখুন, যেমন "logo.png"
-   - "নমুনা" চিহ্ন সরাতে sample অংশে true কে false করুন।
-   ========================================================= */
-const SITE = {
-  logo: "",
-  sample: { features: true, message: true, admission: true },
-
-  welcome: "দ্বীনি ও সাধারণ শিক্ষার সমন্বয়ে জ্ঞান ও নৈতিকতার পথে আমাদের পথচলা।",
-
-  stats: [
-    ["১৯৯৭", "প্রতিষ্ঠার সাল"],
-    ["[সংখ্যা]", "শিক্ষার্থী"],
-    ["[সংখ্যা]", "শিক্ষক ও কর্মচারী"],
-    ["[সংখ্যা]", "শ্রেণি"]
-  ],
-
-  intro: [
-    "পলিয়ানপুর দাখিল মাদ্রাসা ঝিনাইদহ জেলার মহেশপুরের জিন্নাহ নগরে অবস্থিত একটি শিক্ষা প্রতিষ্ঠান। এটি ১৯৯৭ সালে প্রতিষ্ঠিত।",
-    "[প্রতিষ্ঠানের ইতিহাস লিখুন: কারা, কীভাবে প্রতিষ্ঠা করেছেন]",
-    "[প্রতিষ্ঠানের বর্তমান কার্যক্রম ও অর্জন লিখুন]"
-  ],
-
-  facts: [
-    ["প্রতিষ্ঠিত", "১৯৯৭"],
-    ["ঠিকানা", "জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ"],
-    ["EIIN", "[EIIN নম্বর]"],
-    ["এমপিও কোড", "[এমপিও কোড]"],
-    ["সভাপতি", "[সভাপতির নাম]"]
-  ],
-
-  aims: [
-    { icon: "🎯", title: "লক্ষ্য", text: "জ্ঞান, চরিত্র ও মানবিকতায় সমৃদ্ধ আদর্শ মানুষ গড়ে তোলা।" },
-    { icon: "🔭", title: "দৃষ্টিভঙ্গি", text: "দ্বীনি মূল্যবোধ ও যুগোপযোগী শিক্ষার সুন্দর সমন্বয়।" },
-    { icon: "🤝", title: "মূল্যবোধ", text: "সততা, শৃঙ্খলা, আদব ও পরস্পরের প্রতি সম্মান।" }
-  ],
-
-  features: ["কুরআন তিলাওয়াত শিক্ষা", "নৈতিক ও চারিত্রিক শিক্ষা", "নিয়মিত পাঠ মূল্যায়ন", "শৃঙ্খলাপূর্ণ পরিবেশ", "সাংস্কৃতিক কার্যক্রম", "ক্রীড়া কার্যক্রম"],
-
-  head: {
-    name: "[প্রধান শিক্ষকের নাম]",
-    role: "সুপারিনটেনডেন্ট / প্রধান শিক্ষক",
-    photo: "",
-    // প্রতিটি অনুচ্ছেদ আলাদা উদ্ধৃতির ভেতরে লিখুন
-    message: [
-      "আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ।",
-      "সকল প্রশংসা মহান আল্লাহ তাআলার, এবং দরুদ ও সালাম প্রিয় নবী হযরত মুহাম্মদ (সা.)-এর প্রতি।",
-      "শিক্ষা মানুষকে আলোকিত করে, আর দ্বীনি শিক্ষা সেই আলোকে সঠিক পথে পরিচালিত করে। আমরা চাই আমাদের প্রতিটি শিক্ষার্থী জ্ঞান ও চরিত্রে সমৃদ্ধ হয়ে দেশ ও জাতির সেবা করুক।",
-      "অভিভাবক, এলাকাবাসী ও শুভাকাঙ্ক্ষীদের দোয়া ও সহযোগিতা কামনা করছি।"
-    ]
-  },
-
-  // শিক্ষক যোগ বা বাদ দিতে একটি পুরো লাইন কপি বা মুছুন
-  teachers: [
-    { name: "[শিক্ষকের নাম]", role: "[পদবি]", subject: "[বিষয়]", photo: "" },
-    { name: "[শিক্ষকের নাম]", role: "[পদবি]", subject: "[বিষয়]", photo: "" },
-    { name: "[শিক্ষকের নাম]", role: "[পদবি]", subject: "[বিষয়]", photo: "" },
-    { name: "[শিক্ষকের নাম]", role: "[পদবি]", subject: "[বিষয়]", photo: "" }
-  ],
-
-  // নতুন নোটিশ সবার উপরে যোগ করুন
-  notices: [
-    { title: "[নোটিশের শিরোনাম]", date: "[তারিখ]", text: "[নোটিশের বিস্তারিত লিখুন]" },
-    { title: "[নোটিশের শিরোনাম]", date: "[তারিখ]", text: "[নোটিশের বিস্তারিত লিখুন]" },
-    { title: "[নোটিশের শিরোনাম]", date: "[তারিখ]", text: "[নোটিশের বিস্তারিত লিখুন]" }
-  ],
-
-  session: "[সাল]",
-  admission: [
-    { icon: "📚", title: "শ্রেণিসমূহ", items: ["[ভর্তিযোগ্য শ্রেণি]", "[আসন সংখ্যা]", "[ভর্তির সময়সীমা]"] },
-    { icon: "📄", title: "প্রয়োজনীয় কাগজপত্র", items: ["জন্ম নিবন্ধনের কপি", "পাসপোর্ট সাইজ ছবি", "অভিভাবকের পরিচয়পত্রের কপি", "ছাড়পত্র (প্রযোজ্য ক্ষেত্রে)"] },
-    { icon: "📝", title: "ভর্তি প্রক্রিয়া", items: ["ভর্তি ফরম সংগ্রহ", "ফরম পূরণ ও জমা", "কাগজপত্র যাচাই", "ভর্তি নিশ্চিতকরণ"] }
-  ],
-
-  // উদাহরণ (বাংলা বা ইংরেজি সংখ্যা): { year: "সাল", total: "পরীক্ষার্থী", pass: "উত্তীর্ণ", gpa5: "জিপিএ-৫" },
-  results: [
-    { year: "[সাল]", total: "[সংখ্যা]", pass: "[সংখ্যা]", gpa5: "[সংখ্যা]" }
-  ],
-
-  gallery: [
-    { caption: "মাদ্রাসা ভবন", image: "", icon: "🕌" },
-    { caption: "শ্রেণিকক্ষ", image: "", icon: "📖" },
-    { caption: "দৈনিক সমাবেশ", image: "", icon: "🇧🇩" },
-    { caption: "ক্রীড়া প্রতিযোগিতা", image: "", icon: "🏆" },
-    { caption: "সাংস্কৃতিক অনুষ্ঠান", image: "", icon: "🎤" },
-    { caption: "পুরস্কার বিতরণী", image: "", icon: "🎖️" }
-  ],
-
-  phone: "[মোবাইল নম্বর]",
-  email: "[ইমেইল ঠিকানা]",
-  hours: "[অফিস খোলার দিন ও সময়]"
-};
-/* ===== নিচের কোড পরিবর্তনের প্রয়োজন নেই ===== */
-const $ = id => document.getElementById(id);
-const DIGITS = "০১২৩৪৫৬৭৮৯";
-const bn = v => String(v).replace(/\d/g, d => DIGITS[d]);
-const en = v => String(v).replace(/[০-৯]/g, d => DIGITS.indexOf(d));
-const esc = v => String(v).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
-const isEmpty = v => !String(v).trim() || String(v).trim().startsWith("[");
-const t = v => isEmpty(v) ? `<span class="ph">${esc(v)}</span>` : esc(v);
-const img = (src, alt) => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">`;
-const person = '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="13"/><path d="M8 62c0-34 48-34 48 0z"/></svg>';
-const fill = (id, list, fn) => $(id).innerHTML = list.map(fn).join("");
-
-if (SITE.logo) {
-  const logo = new Image();
-  logo.alt = "মাদ্রাসার লোগো";
-  logo.onload = () => $("logo").replaceChildren(logo);  // ছবি না পেলে নমুনা লোগোই থাকবে
-  logo.src = SITE.logo;
-}
-document.querySelectorAll("[data-sample]").forEach(el => el.hidden = !SITE.sample[el.dataset.sample]);
-
-$("welcome").innerHTML = t(SITE.welcome);
-fill("stats", SITE.stats, ([v, l]) => `<div class="stat"><strong>${t(v)}</strong>${esc(l)}</div>`);
-fill("intro", SITE.intro, p => `<p>${t(p)}</p>`);
-fill("facts", SITE.facts, ([k, v]) => `<dt>${esc(k)}</dt><dd>${t(v)}</dd>`);
-fill("aims", SITE.aims, a => `<div class="card"><div class="icon">${esc(a.icon)}</div><h3>${esc(a.title)}</h3><p>${t(a.text)}</p></div>`);
-fill("features", SITE.features, f => `<li>${t(f)}</li>`);
-
-const head = SITE.head;
-$("headPhoto").innerHTML = head.photo ? img(head.photo, "প্রধান শিক্ষক") : person;
-$("headName").innerHTML = t(head.name);
-$("headSign").innerHTML = t(head.name);
-$("headRole").textContent = head.role;
-fill("headMsg", head.message, p => `<p>${t(p)}</p>`);
-
-fill("teacherList", SITE.teachers, x =>
-  `<article class="card teacher"><div class="band"></div><div class="avatar">${x.photo ? img(x.photo, x.name) : person}</div>
-   <div class="body"><h3>${t(x.name)}</h3><p>${t(x.role)}</p><p>বিষয়: ${t(x.subject)}</p></div></article>`);
-
-fill("noticeList", SITE.notices, (n, i) =>
-  `<details class="notice"><summary><span class="num">${bn(i + 1)}</span><span>${t(n.title)}<small>📅 ${t(n.date)}</small></span><span class="plus" aria-hidden="true">+</span></summary>
-   <div class="detail">${t(n.text)}</div></details>`);
-if (!SITE.notices.length) $("noticeList").textContent = "এই মুহূর্তে কোনো নোটিশ নেই।";
-
-$("session").innerHTML = t(SITE.session);
-fill("admissionList", SITE.admission, a =>
-  `<div class="card"><h3>${esc(a.icon)} ${esc(a.title)}</h3><ul class="list">${a.items.map(i => `<li>${t(i)}</li>`).join("")}</ul></div>`);
-
-fill("resultBody", SITE.results, r => {
-  const total = Number(en(r.total)), pass = Number(en(r.pass));
-  const valid = !isEmpty(r.total) && !isEmpty(r.pass) && total > 0 && pass >= 0 && pass <= total;
-  const rate = valid ? bn((pass / total * 100).toFixed(1)) + "%" : "—";
-  const cell = (label, value) => `<td data-label="${label}"><span>${value}</span></td>`;
-  return "<tr>" + cell("সাল", t(bn(r.year))) + cell("পরীক্ষার্থী", t(bn(r.total))) + cell("উত্তীর্ণ", t(bn(r.pass))) +
-    cell("জিপিএ-৫", t(bn(r.gpa5))) + cell("পাসের হার", `<b>${rate}</b>`) + "</tr>";
-});
-if (!SITE.results.length) $("resultBody").innerHTML = '<tr><td colspan="5">ফলাফল শীঘ্রই প্রকাশ করা হবে।</td></tr>';
-
-fill("galleryList", SITE.gallery, (g, i) =>
-  `<button type="button" class="tile" data-i="${i}"><span class="frame">${g.image ? img(g.image, g.caption) : `<b>${esc(g.icon)}</b>ছবি যোগ করুন`}</span><span>${t(g.caption)}</span></button>`);
-$("galleryList").addEventListener("click", e => {
-  const tile = e.target.closest(".tile");
-  if (!tile) return;
-  const g = SITE.gallery[tile.dataset.i];
-  if (!g.image) return;
-  $("lbImg").src = g.image;
-  $("lbImg").alt = g.caption;
-  $("lbCap").textContent = g.caption;
-  $("lightbox").showModal();
-});
-$("lbClose").onclick = () => $("lightbox").close();
-
-const link = (href, v) => isEmpty(v) ? t(v) : `<a href="${esc(href)}">${esc(v)}</a>`;
-fill("contactList", [
-  ["📍", "ঠিকানা", "পলিয়ানপুর দাখিল মাদ্রাসা, জিন্নাহ নগর, মহেশপুর, ঝিনাইদহ, বাংলাদেশ"],
-  ["📞", "মোবাইল", link("tel:" + en(SITE.phone).replace(/[^\d+]/g, ""), SITE.phone)],
-  ["✉️", "ইমেইল", link("mailto:" + SITE.email, SITE.email)],
-  ["🕘", "অফিস সময়", t(SITE.hours)]
-], ([i, label, html]) => `<li><i aria-hidden="true">${i}</i><div><b>${label}</b>${html}</div></li>`);
-
-$("form").addEventListener("submit", e => {
-  e.preventDefault();
-  if (isEmpty(SITE.email)) {
-    $("formMsg").textContent = "মাদ্রাসার ইমেইল ঠিকানা এখনো যোগ করা হয়নি।";
-    return;
-  }
-  const f = new FormData(e.target);
-  const body = `নাম: ${f.get("name")}\nমোবাইল: ${f.get("mobile")}\n\n${f.get("msg")}`;
-  location.href = `mailto:${SITE.email}?subject=${encodeURIComponent("ওয়েবসাইট থেকে বার্তা")}&body=${encodeURIComponent(body)}`;
-});
-
-const menu = $("menu"), menuBtn = $("menuBtn");
-function setMenu(open) {
-  menu.classList.toggle("open", open);
-  menuBtn.setAttribute("aria-expanded", open);
-  menuBtn.textContent = open ? "✕ বন্ধ" : "☰ মেনু";
-}
-menuBtn.onclick = () => setMenu(!menu.classList.contains("open"));
-menu.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
-
-const links = [...menu.querySelectorAll("a")];
-function onScroll() {
-  let current = links[0];
-  links.forEach(a => { if (document.querySelector(a.hash).getBoundingClientRect().top <= 120) current = a; });
-  links.forEach(a => a.classList.toggle("active", a === current));
-  $("top").classList.toggle("show", scrollY > 500);
-}
-addEventListener("scroll", onScroll, { passive: true });
-onScroll();
-$("top").onclick = () => scrollTo({ top: 0, behavior: "smooth" });
-
-$("today").textContent = new Date().toLocaleDateString("bn-BD", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
-$("year").textContent = bn(new Date().getFullYear());
-</script>
-</body>
-</html>
+    <div 
